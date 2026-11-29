@@ -1,0 +1,2985 @@
+{
+ "meta": {
+  "run_id": "46231170766",
+  "city": "Алматы",
+  "terms": [
+   "вывоз мусора",
+   "мусор",
+   "вывоз"
+  ],
+  "counts": {
+   "google": 52,
+   "2gis": 40,
+   "yandex": 40
+  },
+  "errors": [],
+  "timing_s": {
+   "google": 0.0,
+   "2gis": 196.6,
+   "yandex": 9.3
+  },
+  "finished_at": "2026-11-29T05:59:18Z"
+ },
+ "items": [
+  {
+   "source": "google",
+   "id": "16717446695467940671",
+   "name": "Вывоз мусора Алматы",
+   "address": "",
+   "lat": 43.218304599999996,
+   "lon": 76.95251569999999,
+   "category": "Вывоз мусора",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B0+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x4a2f118b945aec3f:0xe8004d325ae4fb3f!8m2!3d43.2183046!4d76.9525157!16s%2Fg%2F11zxpckpkr!19sChIJP-xalIsRL0oRP_vkWjJNAOg?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 702 935 5999"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "6173408699515942056",
+   "name": "Грузоперевозки Алматы ГАЗЕЛЬ",
+   "address": "улица Туркебаева 174А, Алматы 050000, Казахстан",
+   "lat": 43.2433078,
+   "lon": 76.8801778,
+   "category": "Служба переездов",
+   "rating": 5,
+   "reviews": 25,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+%D0%93%D0%90%D0%97%D0%95%D0%9B%D0%AC/data=!4m7!3m6!1s0x38836974f6db9de1:0x55ac5a810bf434a8!8m2!3d43.2433078!4d76.8801778!16s%2Fg%2F11pb28rpds!19sChIJ4Z3b9nRpgzgRqDT0C4FarFU?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 333 1996"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "1475928222163135902",
+   "name": "Вывоз мусор Алматы",
+   "address": "",
+   "lat": 44.4744935,
+   "lon": 77.26464779999999,
+   "category": "Вывоз мусора",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x6ea685ac3c06d61d:0x147b8ce5f401ed9e!8m2!3d44.4744935!4d77.2646478!16s%2Fg%2F11p2nzl516!19sChIJHdYGPKyFpm4Rnu0B9OWMexQ?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 448 4515"
+   ],
+   "websites": [
+    "https://vivozmusor.tilda.ws/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "3426291922165004952",
+   "name": "ТОО «KAZ Waste Conversion»",
+   "address": "БЦ «Lotos», ул. Макатаева 117А, Алматы 050000, Казахстан",
+   "lat": 43.2630674,
+   "lon": 76.9250759,
+   "category": "Переработка отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E+%C2%ABKAZ+Waste+Conversion%C2%BB/data=!4m7!3m6!1s0x38836eaeb0d2e2ef:0x2f8ca259956f7a98!8m2!3d43.2630674!4d76.9250759!16s%2Fg%2F11h7f8ndth!19sChIJ7-LSsK5ugzgRmHpvlVmijC8?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 727 393 0815"
+   ],
+   "websites": [
+    "http://kazwc.kz/contact.html"
+   ],
+   "emails": [
+    "info@kazwc.kz"
+   ],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "2051826303482079598",
+   "name": "ИП \"Шершнев С.В.\"",
+   "address": "Джезказганская, 13Б Алматы, Алматы 050061, Казахстан",
+   "lat": 43.255716199999995,
+   "lon": 76.84669939999999,
+   "category": "Поставщик щебня",
+   "rating": 4.6,
+   "reviews": 10,
+   "url": "https://www.google.com/maps/place/%D0%98%D0%9F+%22%D0%A8%D0%B5%D1%80%D1%88%D0%BD%D0%B5%D0%B2+%D0%A1.%D0%92.%22/data=!4m7!3m6!1s0x38836940a6d3a6e1:0x1c798d26e7da296e!8m2!3d43.2557162!4d76.8466994!16s%2Fg%2F11g116wcr1!19sChIJ4abTpkBpgzgRbina5yaNeRw?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 340 2060"
+   ],
+   "websites": [
+    "http://zilok.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 08:00—20:00; вторник: 08:00—20:00; понедельник: 08:00—20:00; пятница: 08:00—20:00; среда: 08:00—20:00; суббота: 08:00—20:00; четверг: 08:00—20:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "3479076553414365088",
+   "name": "Вывоз мусора В Алматы",
+   "address": "",
+   "lat": 48.0057902,
+   "lon": 66.9043114,
+   "category": "Вывоз мусора",
+   "rating": 3.7,
+   "reviews": 3,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B0+%D0%92+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x388369a3ae7491b9:0x304829b140a74fa0!8m2!3d48.0057902!4d66.9043114!16s%2Fg%2F11h8lfgv2j!19sChIJuZF0rqNpgzgRoE-nQLEpSDA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 752 0202"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "7095718051172215205",
+   "name": "Almaty trans",
+   "address": "5 микрорайон 19 бейсебаева 15, ст заря 20, Алматы 050063, Казахстан",
+   "lat": 43.2289354,
+   "lon": 76.8636731,
+   "category": "Транспортные услуги",
+   "rating": 5,
+   "reviews": 8,
+   "url": "https://www.google.com/maps/place/Almaty+trans/data=!4m7!3m6!1s0x3883691215d099c1:0x62790df90a7269a5!8m2!3d43.2289354!4d76.8636731!16s%2Fg%2F11vx3mj71b!19sChIJwZnQFRJpgzgRpWlyCvkNeWI?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 775 744 4499"
+   ],
+   "websites": [
+    "https://almatytrans.kz/"
+   ],
+   "emails": [
+    "info@almatytrans.kz"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 08:00—22:00; вторник: 08:00—22:00; понедельник: 08:00—22:00; пятница: 08:00—22:00; среда: 08:00—22:00; суббота: 08:00—22:00; четверг: 08:00—22:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "14992952722524986435",
+   "name": "Вывоз мусора Алматы - musorOK",
+   "address": "",
+   "lat": 44.4744935,
+   "lon": 77.26464779999999,
+   "category": "Услуги по вывозу мусора",
+   "rating": 5,
+   "reviews": 15,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B0+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+-+musorOK/data=!4m7!3m6!1s0x38836fe50da371db:0xd011ab10a853dc43!8m2!3d44.4744935!4d77.2646478!16s%2Fg%2F11w1mvpv2h!19sChIJ23GjDeVvgzgRQ9xTqBCrEdA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 705 244 0236"
+   ],
+   "websites": [
+    "https://musorok.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "7951564419472160843",
+   "name": "Доктор Санитар",
+   "address": "улица Толе Би 286/8, Алматы 050005, Казахстан",
+   "lat": 43.2462054,
+   "lon": 76.8709298,
+   "category": "Вывоз мусора",
+   "rating": 4.9,
+   "reviews": 113,
+   "url": "https://www.google.com/maps/place/%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80+%D0%A1%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80/data=!4m7!3m6!1s0x3883432a38d3ac55:0x6e59a1b5d745f84b!8m2!3d43.2462054!4d76.8709298!16s%2Fg%2F11rxphjvnj!19sChIJVazTOCpDgzgRS_hF17WhWW4?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 145 7035"
+   ],
+   "websites": [
+    "https://doctorsanitar.adverton.kz/ru"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13909577814091633045",
+   "name": "ТОО \"Алмез\"",
+   "address": "Волочаевская 391б, Алматы, Казахстан",
+   "lat": 43.2974714,
+   "lon": 76.9755974,
+   "category": "Вывоз мусора",
+   "rating": 4.2,
+   "reviews": 5,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E+%22%D0%90%D0%BB%D0%BC%D0%B5%D0%B7%22/data=!4m7!3m6!1s0x38836db666eed6a5:0xc108bf5368961195!8m2!3d43.2974714!4d76.9755974!16s%2Fg%2F11k5jvj71n!19sChIJpdbuZrZtgzgRlRGWaFO_CME?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 222 5767"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 07:00—20:00; понедельник: 07:00—19:30; пятница: 07:00—20:00; среда: 07:00—20:00; суббота: 07:00—17:00; четверг: 07:00—20:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "16871137953854270349",
+   "name": "Грузоперевозки Aлматы Газель - от TransPark",
+   "address": "улица Утеген Батыра 76А, Алматы 050000, Казахстан",
+   "lat": 43.239162,
+   "lon": 76.8592081,
+   "category": "Служба переездов",
+   "rating": 4.8,
+   "reviews": 104,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+A%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+%D0%93%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C+-+%D0%BE%D1%82+TransPark/data=!4m7!3m6!1s0x388369c6dd74aa91:0xea225294f8182b8d!8m2!3d43.239162!4d76.8592081!16s%2Fg%2F11j0w6xc2f!19sChIJkap03cZpgzgRjSsY-JRSIuo?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 997 0728"
+   ],
+   "websites": [
+    "https://trans-park.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "12362393252162146773",
+   "name": "Мусоросортировочный завод г.Алматы (ТОО \"Green Recycle\")",
+   "address": "г.Алматы, мкр.Алгабас, ул.7, уч.134/12, Алматы, Казахстан",
+   "lat": 43.2949258,
+   "lon": 76.777008,
+   "category": "Переработка отходов",
+   "rating": 4.1,
+   "reviews": 71,
+   "url": "https://www.google.com/maps/place/%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%BE%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9+%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4+%D0%B3.%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+%28%D0%A2%D0%9E%D0%9E+%22Green+Recycle%22%29/data=!4m7!3m6!1s0x3883417e28061959:0xab900b2a00cf91d5!8m2!3d43.2949258!4d76.777008!16s%2Fg%2F11gns7j_7g!19sChIJWRkGKH5BgzgR1ZHPACoLkKs?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 771 789 0104"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 08:00—18:00; понедельник: 08:00—18:00; пятница: 08:00—18:00; среда: 08:00—18:00; суббота: Закрыто; четверг: 08:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "17617669411932874650",
+   "name": "Вывоз мусора Eco-Service",
+   "address": "",
+   "lat": 43.218304599999996,
+   "lon": 76.95251569999999,
+   "category": "Вывоз мусора",
+   "rating": 5,
+   "reviews": 2,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B0+Eco-Service/data=!4m7!3m6!1s0x441d6343d3a92105:0xf47e88fcdc86279a!8m2!3d43.2183046!4d76.9525157!16s%2Fg%2F11z7cv7rj2!19sChIJBSGp00NjHUQRmieG3PyIfvQ?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 259 1433"
+   ],
+   "websites": [
+    "https://eco-service.kz/vyvoz-musora//"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "7071601509024119532",
+   "name": "AROLT",
+   "address": "пр-т. Турара Рыскулова 75, Алматы 050010, Казахстан",
+   "lat": 43.279655899999995,
+   "lon": 76.9063948,
+   "category": "Производитель металлоизделий",
+   "rating": 5,
+   "reviews": 74,
+   "url": "https://www.google.com/maps/place/AROLT/data=!4m7!3m6!1s0x38836bc26f39fc07:0x6223601b027fbaec!8m2!3d43.2796559!4d76.9063948!16s%2Fg%2F11nn4myrjh!19sChIJB_w5b8JrgzgR7Lp_AhtgI2I?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 700 086 8680"
+   ],
+   "websites": [
+    "https://aroltmetal.kz/"
+   ],
+   "emails": [
+    "arolt_metal@outlook.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 08:00—17:00; понедельник: 08:00—17:00; пятница: 08:00—17:00; среда: 08:00—17:00; суббота: Закрыто; четверг: 08:00—17:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "9273584690237010827",
+   "name": "ТОО \"EcoLog Kazakhstan\"",
+   "address": "ул. Серикова 61, Алматы 050000, Казахстан",
+   "lat": 43.3027276,
+   "lon": 76.919664,
+   "category": "Переработка отходов",
+   "rating": 5,
+   "reviews": 10,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E+%22EcoLog+Kazakhstan%22/data=!4m7!3m6!1s0x38836dc2ed6c6b75:0x80b264246813f38b!8m2!3d43.3027276!4d76.919664!16s%2Fg%2F11r4109w_f!19sChIJdWts7cJtgzgRi_MTaCRksoA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 333 3444"
+   ],
+   "websites": [
+    "http://ecolog.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 09:00—18:00; понедельник: 09:00—18:00; пятница: 09:00—18:00; среда: 09:00—18:00; суббота: Закрыто; четверг: 09:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "17693021409482002547",
+   "name": "Доставка песка, щебня, глины, отсева, вывоз мусора и снега",
+   "address": "Есенина16/1, Боралдай 040708, Казахстан",
+   "lat": 43.366053799999996,
+   "lon": 76.8527732,
+   "category": "Поставщик щебня",
+   "rating": 5,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0+%D0%BF%D0%B5%D1%81%D0%BA%D0%B0,+%D1%89%D0%B5%D0%B1%D0%BD%D1%8F,+%D0%B3%D0%BB%D0%B8%D0%BD%D1%8B,+%D0%BE%D1%82%D1%81%D0%B5%D0%B2%D0%B0,+%D0%B2%D1%8B%D0%B2%D0%BE%D0%B7+%D0%BC%D1%83%D1%81%D0%BE%D1%80%D0%B0+%D0%B8+%D1%81%D0%BD%D0%B5%D0%B3%D0%B0/data=!4m7!3m6!1s0x388315f816170bbb:0xf58a3d3af38e5073!8m2!3d43.3660538!4d76.8527732!16s%2Fg%2F11h86s6dk4!19sChIJuwsXFvgVgzgRc1CO8zo9ivU?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 708 670 6051"
+   ],
+   "websites": [],
+   "emails": [
+    "info@almatytrans.kz"
+   ],
+   "socials": {
+    "vk": [
+     "https://dostavka-kamaz.kz/"
+    ]
+   },
+   "hours": "воскресенье: 08:00—20:00; вторник: 08:00—20:00; понедельник: 08:00—20:00; пятница: 08:00—20:00; среда: 08:00—20:00; суббота: 08:00—20:00; четверг: 08:00—20:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "15414549125873999546",
+   "name": "Zhomartov",
+   "address": "",
+   "lat": 44.4744935,
+   "lon": 77.26464779999999,
+   "category": "Вывоз мусора",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/Zhomartov/data=!4m7!3m6!1s0x42a15200dd5d9b7d:0xd5eb7ac29c871eba!8m2!3d44.4744935!4d77.2646478!16s%2Fg%2F11ykrtlftm!19sChIJfZtd3QBSoUIRuh6HnMJ669U?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 776 862 6188"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "12033338548423562351",
+   "name": "ПромТехноРесурс",
+   "address": "7V38+4VF ПромТехноРесурс, ул. имени Грановского, Алматы 050030, Казахстан",
+   "lat": 43.2528003,
+   "lon": 76.8671846,
+   "category": "Переработка отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%9F%D1%80%D0%BE%D0%BC%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%A0%D0%B5%D1%81%D1%83%D1%80%D1%81/data=!4m7!3m6!1s0x3883698343c309bd:0xa6ff01a788cd146f!8m2!3d43.2528003!4d76.8671846!16s%2Fg%2F11h42xyk7y!19sChIJvQnDQ4NpgzgRbxTNiKcB_6Y?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 727 328 5577"
+   ],
+   "websites": [
+    "http://www.tresurs.kz/stati/113-musor-posle-piknika-ekologicheskoe-reshenie"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "17750709459784480436",
+   "name": "Грузоперевозки",
+   "address": "улица Сулейменова 30, Алматы, Казахстан",
+   "lat": 43.210257899999995,
+   "lon": 76.8786465,
+   "category": "Служба переездов",
+   "rating": 5,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8/data=!4m7!3m6!1s0x388368f3fb8dd17b:0xf6573034d59eb6b4!8m2!3d43.2102579!4d76.8786465!16s%2Fg%2F11h_tjxvrv!19sChIJe9GN-_NogzgRtLae1TQwV_Y?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 771 576 7610"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 09:00—21:00; вторник: 09:00—21:00; понедельник: 09:00—21:00; пятница: 09:00—21:00; среда: 09:00—21:00; суббота: 09:00—21:00; четверг: 09:00—21:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "3605655608824068232",
+   "name": "Грузоперевозки газель Алматы. Грузчики разнорабочии Алматы. Сборка мебели Алматы.",
+   "address": "10 микрорайон, дом 17, Алматы, Казахстан",
+   "lat": 43.2220146,
+   "lon": 76.8512485,
+   "category": "Служба переездов",
+   "rating": 4.6,
+   "reviews": 11,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%B3%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.+%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA%D0%B8+%D1%80%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.+%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0+%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B./data=!4m7!3m6!1s0x3883696add020311:0x3209dcac325a7888!8m2!3d43.2220146!4d76.8512485!16s%2Fg%2F11sdzz_zbd!19sChIJEQMC3WppgzgRiHhaMqzcCTI?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 771 058 4885"
+   ],
+   "websites": [
+    "http://almati.razgruzchiki.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 07:00—23:00; вторник: 07:00—23:00; понедельник: 07:00—23:00; пятница: 07:00—23:00; среда: 07:00—23:00; суббота: 07:00—23:00; четверг: 07:00—23:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "12747944474456293221",
+   "name": "NULOOP KAZAKHSTAN",
+   "address": "проспект Аль-Фараби 7 к5А. 318 кабинет. 26 этаж, Алматы 000002, Казахстан",
+   "lat": 43.231800899999996,
+   "lon": 76.9453564,
+   "category": "Переработка отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/NULOOP+KAZAKHSTAN/data=!4m7!3m6!1s0x38836f1f74bd5503:0xb0e9cbf5405eff65!8m2!3d43.2318009!4d76.9453564!16s%2Fg%2F11z5bllbf0!19sChIJA1W9dB9vgzgRZf9eQPXL6bA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 580 1882"
+   ],
+   "websites": [
+    "https://nuloop.kz/"
+   ],
+   "emails": [
+    "infonuloop@gmail.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 08:00—17:00; понедельник: 08:00—17:00; пятница: 08:00—17:00; среда: 08:00—17:00; суббота: Закрыто; четверг: 08:00—17:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "16005831238542094837",
+   "name": "Halyk-Cargo",
+   "address": "пр-т. Райымбека 483а, Алматы 050000, Казахстан",
+   "lat": 43.2521085,
+   "lon": 76.85758679999999,
+   "category": "Вывоз мусора",
+   "rating": 5,
+   "reviews": 15,
+   "url": "https://www.google.com/maps/place/Halyk-Cargo/data=!4m7!3m6!1s0x388369b25bd7a029:0xde2022b57c26f1f5!8m2!3d43.2521085!4d76.8575868!16s%2Fg%2F11svdqhwbw!19sChIJKaDXW7JpgzgR9fEmfLUiIN4?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 747 729 1989"
+   ],
+   "websites": [
+    "https://halyk-cargo.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "10172477104004792043",
+   "name": "Ecosen",
+   "address": "улица Розыбакиева 247/3, Алматы 050060, Казахстан",
+   "lat": 43.2009105,
+   "lon": 76.89153019999999,
+   "category": "Пункт приёма перерабатываемых отходов",
+   "rating": 5,
+   "reviews": 5,
+   "url": "https://www.google.com/maps/place/Ecosen/data=!4m7!3m6!1s0x388369c17f61db33:0x8d2be607adfffeeb!8m2!3d43.2009105!4d76.8915302!16s%2Fg%2F11tpb70z71!19sChIJM9thf8FpgzgR6_7_rQfmK40?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://www.instagram.com/ecosen.kz/"
+    ]
+   },
+   "hours": "воскресенье: 10:00—19:00; вторник: 10:00—19:00; понедельник: 10:00—19:00; пятница: 10:00—19:00; среда: 10:00—19:00; суббота: 10:00—19:00; четверг: 10:00—19:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "14689503429920898959",
+   "name": "Клининг Алматы «Клининг Сервис»",
+   "address": "улица Жамбыла 124, Алматы 050000, Казахстан",
+   "lat": 43.2461321,
+   "lon": 76.922721,
+   "category": "Уборка жилых помещений",
+   "rating": 4.7,
+   "reviews": 267,
+   "url": "https://www.google.com/maps/place/%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+%C2%AB%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3+%D0%A1%D0%B5%D1%80%D0%B2%D0%B8%D1%81%C2%BB/data=!4m7!3m6!1s0x38836ecbb12fffff:0xcbdb998a8b513f8f!8m2!3d43.2461321!4d76.922721!16s%2Fg%2F11hynjj4xm!19sChIJ__8vsctugzgRjz9Ri4qZ28s?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 747 708 8880"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "16733138948018664995",
+   "name": "Тоо \"Таза Алем Астана\"",
+   "address": "улица Бейбитшилик 18, Астана 010000, Казахстан",
+   "lat": 51.1722013,
+   "lon": 71.4200707,
+   "category": "Услуги по сбору мусора",
+   "rating": 4,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%BE%D0%BE+%22%D0%A2%D0%B0%D0%B7%D0%B0+%D0%90%D0%BB%D0%B5%D0%BC+%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%22/data=!4m7!3m6!1s0x4245872ab6d8fb0d:0xe8380d379de7f623!8m2!3d51.1722013!4d71.4200707!16s%2Fg%2F11df0whbpd!19sChIJDfvYtiqHRUIRI_bnnTcNOOg?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 702 777 8941"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "10257635641963995586",
+   "name": "Global Logistics | Грузоперевозки | Переезды | Грузчики Алматы",
+   "address": "",
+   "lat": 43.218304599999996,
+   "lon": 76.95251569999999,
+   "category": "Служба переездов",
+   "rating": 5,
+   "reviews": 4,
+   "url": "https://www.google.com/maps/place/Global+Logistics+%7C+%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%7C+%D0%9F%D0%B5%D1%80%D0%B5%D0%B5%D0%B7%D0%B4%D1%8B+%7C+%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x62d078e2e50fca7f:0x8e5a7144e2a661c2!8m2!3d43.2183046!4d76.9525157!16s%2Fg%2F11n3wphnv2!19sChIJf8oP5eJ40GIRwmGm4kRxWo4?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 771 000 6900"
+   ],
+   "websites": [
+    "https://global-logistics.kz/"
+   ],
+   "emails": [
+    "ramlogistics.kz@gmail.com"
+   ],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "3150529997327702258",
+   "name": "ТОО New Capital Company",
+   "address": "Кульджинский тракт 4А, Алматы, Казахстан",
+   "lat": 43.285363,
+   "lon": 76.9860219,
+   "category": "Центр по переработке отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E+New+Capital+Company/data=!4m7!3m6!1s0x38836dc2b7bdfb73:0x2bb8ee5720ee18f2!8m2!3d43.285363!4d76.9860219!16s%2Fg%2F11fll2sxyr!19sChIJc_u9t8JtgzgR8hjuIFfuuCs?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 7272 39 49 43"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "12623683953848609637",
+   "name": "Грузоперевозки Усть-каменогорск",
+   "address": "Добролюбова 29/1, Усть-Каменогорск 070018, Казахстан",
+   "lat": 49.9674913,
+   "lon": 82.5900454,
+   "category": "Служба переездов",
+   "rating": 4.8,
+   "reviews": 20,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%A3%D1%81%D1%82%D1%8C-%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/data=!4m7!3m6!1s0x42eb458a90032313:0xaf3055ac41f1eb65!8m2!3d49.9674913!4d82.5900454!16s%2Fg%2F11h3kcycbw!19sChIJEyMDkIpF60IRZevxQaxVMK8?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 990 8790"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "3991453092794190772",
+   "name": "Прием вторсырья",
+   "address": "улица Казыбаева 26, Алматы, Казахстан",
+   "lat": 43.278897,
+   "lon": 76.9183676,
+   "category": "Центр по переработке отходов",
+   "rating": 4.5,
+   "reviews": 4,
+   "url": "https://www.google.com/maps/place/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC+%D0%B2%D1%82%D0%BE%D1%80%D1%81%D1%8B%D1%80%D1%8C%D1%8F/data=!4m7!3m6!1s0x38836dd32093ca2f:0x37647d70b5a1cbb4!8m2!3d43.278897!4d76.9183676!16s%2Fg%2F11lrdrnbm5!19sChIJL8qTINNtgzgRtMuhtXB9ZDc?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 744 2643"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 07:30—19:00; понедельник: 07:30—19:00; пятница: 07:30—19:00; среда: 07:30—19:00; суббота: 08:00—16:00; четверг: 07:30—19:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "11847760380328257055",
+   "name": "УтильЭкоСервис",
+   "address": "улица Желтоксан 103, Алматы 050000, Казахстан",
+   "lat": 43.255888399999996,
+   "lon": 76.9392031,
+   "category": "Переработка отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%A3%D1%82%D0%B8%D0%BB%D1%8C%D0%AD%D0%BA%D0%BE%D0%A1%D0%B5%D1%80%D0%B2%D0%B8%D1%81/data=!4m7!3m6!1s0x38836ebdd995ae0b:0xa46bb34b3569a61f!8m2!3d43.2558884!4d76.9392031!16s%2Fg%2F11hynjmgtk!19sChIJC66V2b1ugzgRH6ZpNUuza6Q?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 727 5128"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "12848263521792251101",
+   "name": "Грузоперевозки Алматы",
+   "address": "улица Жибек Жолы 135, Алматы 050000, Казахстан",
+   "lat": 43.2615179,
+   "lon": 76.929853,
+   "category": "Служба доставки",
+   "rating": 4.8,
+   "reviews": 37,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x38836f268e0e499b:0xb24e33999d0954dd!8m2!3d43.2615179!4d76.929853!16s%2Fg%2F11gs5fxnwv!19sChIJm0kOjiZvgzgR3VQJnZkzTrI?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 708 971 1818"
+   ],
+   "websites": [
+    "https://logistic-pro.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "14559866917996542165",
+   "name": "Beka-service.kz",
+   "address": "",
+   "lat": 43.218304599999996,
+   "lon": 76.95251569999999,
+   "category": "Вывоз мусора",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/Beka-service.kz/data=!4m7!3m6!1s0x639449b94d0d9e3d:0xca0f09d2082538d5!8m2!3d43.2183046!4d76.9525157!16s%2Fg%2F11zwqwwj47!19sChIJPZ4NTblJlGMR1TglCNIJD8o?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 771 414 5456"
+   ],
+   "websites": [
+    "https://beka-service.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13566499346680963590",
+   "name": "ТОО_КАТ_КОПРОРЕЙШН",
+   "address": "ул. Тюлькубасская 2, Алматы, Казахстан",
+   "lat": 43.288770899999996,
+   "lon": 76.9509319,
+   "category": "Переработка отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E_%D0%9A%D0%90%D0%A2_%D0%9A%D0%9E%D0%9F%D0%A0%D0%9E%D0%A0%D0%95%D0%98%CC%86%D0%A8%D0%9D/data=!4m7!3m6!1s0x38836d60b3bc38c1:0xbc45e347047ce206!8m2!3d43.2887709!4d76.9509319!16s%2Fg%2F11rfr6dykk!19sChIJwTi8s2BtgzgRBuJ8BEfjRbw?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 161 8483"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 10:00—19:00; вторник: 09:30—20:00; понедельник: 09:30—20:00; пятница: 09:30—20:00; среда: 09:30—20:00; суббота: 10:00—19:00; четверг: 09:30—20:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "6445667975867742672",
+   "name": "Ассоциация \"Kaz-Waste\"",
+   "address": "пр. Аль-Фараби 15 к4в, Алматы 050059, Казахстан",
+   "lat": 43.2310175,
+   "lon": 76.9454344,
+   "category": "Ассоциация / Организация",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%90%D1%81%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F+%22Kaz-Waste%22/data=!4m7!3m6!1s0x38836edb39055555:0x59739cdf99b539d0!8m2!3d43.2310175!4d76.9454344!16s%2Fg%2F11flbfmf2n!19sChIJVVUFOdtugzgR0Dm1md-cc1k?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 776 255 8421"
+   ],
+   "websites": [
+    "http://kaz-waste.kz/contacts/"
+   ],
+   "emails": [
+    "infokazwaste@gmail.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 09:00—18:00; понедельник: 09:00—18:00; пятница: 09:00—18:00; среда: 09:00—18:00; суббота: Закрыто; четверг: 09:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "10694608921446770538",
+   "name": "Грузоперевозки Алматы по Казахстану, междугородние грузоперевозки, перевозки грузов, перевозка вещей Intellect Logistic",
+   "address": "пр-т. Райымбека 212, Алматы 050000, Казахстан",
+   "lat": 43.2603528,
+   "lon": 76.8923342,
+   "category": "Логистические услуги",
+   "rating": 5,
+   "reviews": 17,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B+%D0%BF%D0%BE+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%83,+%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8,+%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B8+%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2,+%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B7%D0%BA%D0%B0+%D0%B2%D0%B5%D1%89%D0%B5%D0%B9+Intellect+Logistic/data=!4m7!3m6!1s0x82128c5a02f9768b:0x946ae226ce8ee76a!8m2!3d43.2603528!4d76.8923342!16s%2Fg%2F11sbpwsbyx!19sChIJi3b5AlqMEoIRaueOzibiapQ?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 252 9152"
+   ],
+   "websites": [
+    "https://logisticheskayacompaniya.kz/"
+   ],
+   "emails": [
+    "eurasian.info.2021@gmail.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 09:00—19:00; вторник: 09:00—19:00; понедельник: 09:00—19:00; пятница: 09:00—19:00; среда: 09:00—19:00; суббота: 09:00—19:00; четверг: 09:00—19:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "15918004255213635703",
+   "name": "Kat Almaty Прием и удаление катализаторов",
+   "address": "ул. Чурина 25, Алматы 005000, Казахстан",
+   "lat": 43.2628227,
+   "lon": 76.8615785,
+   "category": "Транспортные услуги",
+   "rating": 5,
+   "reviews": 2,
+   "url": "https://www.google.com/maps/place/Kat+Almaty+%D0%9F%D1%80%D0%B8%D0%B5%D0%BC+%D0%B8+%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BA%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2/data=!4m7!3m6!1s0x38836bc9fa11470d:0xdce81c886d2a4877!8m2!3d43.2628227!4d76.8615785!16s%2Fg%2F11k9lkjfgx!19sChIJDUcR-slrgzgRd0gqbYgc6Nw?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 226 6447"
+   ],
+   "websites": [
+    "https://kat-almaty.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "992023555070395549",
+   "name": "Все везем",
+   "address": "ул. Касыма Шарипова 119, Алматы, Казахстан",
+   "lat": 43.2621659,
+   "lon": 76.83028,
+   "category": "Служба переездов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%92%D1%81%D0%B5+%D0%B2%D0%B5%D0%B7%D0%B5%D0%BC/data=!4m7!3m6!1s0x38836b680ec65fe5:0xdc4602ad8ca849d!8m2!3d43.2621659!4d76.83028!16s%2Fg%2F11x2_ly0sn!19sChIJ5V_GDmhrgzgRnYTK2CpgxA0?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 702 131 4500"
+   ],
+   "websites": [
+    "https://vse-vezem.kz/"
+   ],
+   "emails": [
+    "info@vse-vezem.kz"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "2772035934829846662",
+   "name": "Vista Systems",
+   "address": "улица Бруно 112, Алматы 050009, Казахстан",
+   "lat": 43.2457631,
+   "lon": 76.8851196,
+   "category": "Торговец подержанными вещами",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/Vista+Systems/data=!4m7!3m6!1s0x3883693f449551fb:0x26783ffef026a086!8m2!3d43.2457631!4d76.8851196!16s%2Fg%2F11lgycgqlx!19sChIJ-1GVRD9pgzgRhqAm8P4_eCY?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 177 9222"
+   ],
+   "websites": [
+    "https://vss.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "16824464682858432587",
+   "name": "ТОО \"КазМакТрейд\" пункт приема макулатуры и пластика",
+   "address": "Ырысты 15 а, Алматы, Казахстан",
+   "lat": 43.267648099999995,
+   "lon": 76.8544853,
+   "category": "Центр по переработке отходов",
+   "rating": 5,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/%D0%A2%D0%9E%D0%9E+%22%D0%9A%D0%B0%D0%B7%D0%9C%D0%B0%D0%BA%D0%A2%D1%80%D0%B5%D0%B9%D0%B4%22+%D0%BF%D1%83%D0%BD%D0%BA%D1%82+%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0+%D0%BC%D0%B0%D0%BA%D1%83%D0%BB%D0%B0%D1%82%D1%83%D1%80%D1%8B+%D0%B8+%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0/data=!4m7!3m6!1s0x38836bc4f9e21b71:0xe97c817d3de1c84b!8m2!3d43.2676481!4d76.8544853!16s%2Fg%2F11p5j7stb1!19sChIJcRvi-cRrgzgRS8jhPX2BfOk?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 707 2021"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://www.instagram.com/kazmaktrade/"
+    ]
+   },
+   "hours": "воскресенье: Закрыто; вторник: 08:00—17:00; понедельник: 08:00—17:00; пятница: 08:00—17:00; среда: 08:00—17:00; суббота: Закрыто; четверг: 08:00—17:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "2275286110684404336",
+   "name": "Nash сервис",
+   "address": "улица Яссауи 195а, Алматы, Казахстан",
+   "lat": 43.2090233,
+   "lon": 76.8359663,
+   "category": "Автомастерская",
+   "rating": 4.5,
+   "reviews": 135,
+   "url": "https://www.google.com/maps/place/Nash+%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81/data=!4m7!3m6!1s0x38836825130bab31:0x1f9370a9a5b95a70!8m2!3d43.2090233!4d76.8359663!16s%2Fg%2F11dxbc_7hb!19sChIJMasLEyVogzgRcFq5palwkx8?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 688 8222"
+   ],
+   "websites": [
+    "http://nashservice.kz/"
+   ],
+   "emails": [
+    "nash_serviceavto@mail.ru"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 10:00—17:00; вторник: 09:00—18:00; понедельник: 09:00—18:00; пятница: 09:00—18:00; среда: 09:00—18:00; суббота: 09:00—18:00; четверг: 09:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "17778588526820150285",
+   "name": "Грузоподъем (ИП \"Егоров Сергей\")",
+   "address": "пр-т. Назарбаева 152, Алматы 050020, Казахстан",
+   "lat": 43.2458691,
+   "lon": 76.9481859,
+   "category": "Служба доставки грузовых и почтовых отправлений",
+   "rating": 4,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/%D0%93%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC+%28%D0%98%D0%9F+%22%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2+%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%22%29/data=!4m7!3m6!1s0x3883659fa23e4a2b:0xf6ba3c11f4f34c0d!8m2!3d43.2458691!4d76.9481859!16s%2Fg%2F11cnd4jhv1!19sChIJK0o-op9lgzgRDUzz9BE8uvY?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 398 6266"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 09:00—22:00; вторник: 09:00—22:00; понедельник: 09:00—22:00; пятница: 09:00—22:00; среда: 09:00—22:00; суббота: 09:00—22:00; четверг: 09:00—22:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "832339585991141622",
+   "name": "KWR",
+   "address": "",
+   "lat": 43.218304599999996,
+   "lon": 76.95251569999999,
+   "category": "Услуги по сбору мусора",
+   "rating": 3.7,
+   "reviews": 3,
+   "url": "https://www.google.com/maps/place/KWR/data=!4m7!3m6!1s0x38836b43b9765d55:0xb8d10718b7f68f6!8m2!3d43.2183046!4d76.9525157!16s%2Fg%2F11j20mq6z7!19sChIJVV12uUNrgzgR9mh_i3EQjQs?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 7272 45 81 43"
+   ],
+   "websites": [
+    "https://www.kwr.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13861496332605099905",
+   "name": "ПРОЧИСТКА КАНАЛИЗАЦИИ АЛМАТЫ",
+   "address": "улица Розыбакиева 127, Алматы 050060, Казахстан",
+   "lat": 43.223805999999996,
+   "lon": 76.8914059,
+   "category": "Канализационная служба",
+   "rating": 4.8,
+   "reviews": 6,
+   "url": "https://www.google.com/maps/place/%D0%9F%D0%A0%D0%9E%D0%A7%D0%98%D0%A1%D0%A2%D0%9A%D0%90+%D0%9A%D0%90%D0%9D%D0%90%D0%9B%D0%98%D0%97%D0%90%D0%A6%D0%98%D0%98+%D0%90%D0%9B%D0%9C%D0%90%D0%A2%D0%AB/data=!4m7!3m6!1s0x388369006546fe5b:0xc05ded79204e8f81!8m2!3d43.223806!4d76.8914059!16s%2Fg%2F11x143__57!19sChIJW_5GZQBpgzgRgY9OIHntXcA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 775 762 9099"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13865558670139326030",
+   "name": "Стеклотара",
+   "address": "6VQM+54X Стеклотара, Алматы 050000, Казахстан",
+   "lat": 43.2379761,
+   "lon": 76.8828618,
+   "category": "Центр по переработке отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/%D0%A1%D1%82%D0%B5%D0%BA%D0%BB%D0%BE%D1%82%D0%B0%D1%80%D0%B0/data=!4m7!3m6!1s0x388369007045511d:0xc06c5c25c9fdfe4e!8m2!3d43.2379761!4d76.8828618!16s%2Fg%2F11m5k5sz2m!19sChIJHVFFcABpgzgRTv79ySVcbMA?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "15262768293202227245",
+   "name": "Kazakhstan waste recycling",
+   "address": "улица Утеген Батыра 3, Алматы 050000, Казахстан",
+   "lat": 43.233674799999996,
+   "lon": 76.8670733,
+   "category": "Центр по переработке отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://www.google.com/maps/place/Kazakhstan+waste+recycling/data=!4m7!3m6!1s0x3883699f5ac0e64b:0xd3d03ee5a569f02d!8m2!3d43.2336748!4d76.8670733!16s%2Fg%2F11fqd39l_q!19sChIJS-bAWp9pgzgRLfBppeU-0NM?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 351 4158"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "15852892121280936079",
+   "name": "PROFF RAZBOR - контрактные автозапчасти на внедорожники TOYOTA",
+   "address": "ул. Сулейменова 1А, Алматы 050038, Казахстан",
+   "lat": 43.257376699999995,
+   "lon": 76.8358287,
+   "category": "Авторазборка",
+   "rating": 4.8,
+   "reviews": 27,
+   "url": "https://www.google.com/maps/place/PROFF+RAZBOR+-+%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D1%8B%D0%B5+%D0%B0%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%BF%D1%87%D0%B0%D1%81%D1%82%D0%B8+%D0%BD%D0%B0+%D0%B2%D0%BD%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%B8+TOYOTA/data=!4m7!3m6!1s0x38836b92cb384a2b:0xdc00c9645f89f88f!8m2!3d43.2573767!4d76.8358287!16s%2Fg%2F11h23rf0yz!19sChIJK0o4y5JrgzgRj_iJX2TJANw?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 747 380 7785"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: Закрыто; вторник: 10:00—18:00; понедельник: 10:00—18:00; пятница: 10:00—18:00; среда: 10:00—18:00; суббота: 10:00—14:00; четверг: 10:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "911008928618435495",
+   "name": "Rocket Plastic",
+   "address": "ул. Сатпаева 22/1 a, Алматы 480000, Казахстан",
+   "lat": 43.2361254,
+   "lon": 76.9324286,
+   "category": "Центр по переработке отходов",
+   "rating": 5,
+   "reviews": 3,
+   "url": "https://www.google.com/maps/place/Rocket+Plastic/data=!4m7!3m6!1s0x38836f062706fa3b:0xca48dcb3982d3a7!8m2!3d43.2361254!4d76.9324286!16s%2Fg%2F11h_j9gjsn!19sChIJO_oGJwZvgzgRp9OCOcuNpAw?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 932 9919"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/rocketplastic?igshid=1tb15bfm76yd7"
+    ]
+   },
+   "hours": "воскресенье: Закрыто; вторник: 10:00—18:30; понедельник: 10:00—18:30; пятница: 10:00—18:30; среда: 10:00—18:30; суббота: 11:00—16:00; четверг: 10:00—18:30",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "14781430797830230753",
+   "name": "SeptikAlmaty",
+   "address": "улица Розыбакиева д94, Алматы 050000, Казахстан",
+   "lat": 43.2400348,
+   "lon": 76.89006619999999,
+   "category": "Канализационная служба",
+   "rating": 1,
+   "reviews": 1,
+   "url": "https://www.google.com/maps/place/SeptikAlmaty/data=!4m7!3m6!1s0x388369f68e7b680f:0xcd2230fec8b092e1!8m2!3d43.2400348!4d76.8900662!16s%2Fg%2F11r4q000qk!19sChIJD2h7jvZpgzgR4ZKwyP4wIs0?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 707 710 6788"
+   ],
+   "websites": [
+    "https://www.septikalmaty.kz/"
+   ],
+   "emails": [
+    "almaty.septic@gmail.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 07:00—20:00; вторник: 07:00—20:00; понедельник: 07:00—20:00; пятница: 07:00—20:00; среда: 07:00—20:00; суббота: 07:00—20:00; четверг: 07:00—20:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "9980016824269529535",
+   "name": "АнГрид",
+   "address": "улица Жибек Жолы 50, Алматы 050002, Казахстан",
+   "lat": 43.262381999999995,
+   "lon": 76.955574,
+   "category": "Сантехник",
+   "rating": 4.2,
+   "reviews": 42,
+   "url": "https://www.google.com/maps/place/%D0%90%D0%BD%D0%93%D1%80%D0%B8%D0%B4/data=!4m7!3m6!1s0x38836bf6a873eb63:0x8a80246cdf01e1bf!8m2!3d43.262382!4d76.955574!16s%2Fg%2F1hc2mc46q!19sChIJY-tzqPZrgzgRv-EB32wkgIo?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 701 900 5047"
+   ],
+   "websites": [
+    "https://www.angrid.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 24 часа в сутки; вторник: 24 часа в сутки; понедельник: 24 часа в сутки; пятница: 24 часа в сутки; среда: 24 часа в сутки; суббота: 24 часа в сутки; четверг: 24 часа в сутки",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "17147615607498397695",
+   "name": "Авторазбор «SuBarin» Автосервис",
+   "address": "ул. Алматинская 30, Алматы, Казахстан",
+   "lat": 43.265769,
+   "lon": 76.850572,
+   "category": "Авторазборка",
+   "rating": 4.6,
+   "reviews": 52,
+   "url": "https://www.google.com/maps/place/%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80+%C2%ABSuBarin%C2%BB+%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81/data=!4m7!3m6!1s0x38836bb2cacf7c3b:0xedf8918b05e2d7ff!8m2!3d43.265769!4d76.850572!16s%2Fg%2F11j7hk4qph!19sChIJO3zPyrJrgzgR_9fiBYuR-O0?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 777 666 5352"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/subarin_avtorazbor?igshid=1iabm95my5cxp"
+    ]
+   },
+   "hours": "воскресенье: 10:00—17:00; вторник: 09:00—18:00; понедельник: 09:00—18:00; пятница: 09:00—18:00; среда: 09:00—18:00; суббота: 09:00—18:00; четверг: 09:00—18:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13275487108927612289",
+   "name": "AVTOSKLAD",
+   "address": "пр-т. Турара Рыскулова 149/3, Алматы, Казахстан",
+   "lat": 43.2498387,
+   "lon": 76.8372067,
+   "category": "Авторазборка",
+   "rating": 4.1,
+   "reviews": 28,
+   "url": "https://www.google.com/maps/place/AVTOSKLAD/data=!4m7!3m6!1s0x38836b9ec5da32cd:0xb83c013063e86581!8m2!3d43.2498387!4d76.8372067!16s%2Fg%2F11clybm8_2!19sChIJzTLaxZ5rgzgRgWXoYzABPLg?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 702 832 7040"
+   ],
+   "websites": [
+    "http://avtosklad-asia.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "воскресенье: 10:00—15:00; вторник: 09:00—17:00; понедельник: 09:00—17:00; пятница: 09:00—17:00; среда: 09:00—17:00; суббота: 10:00—15:00; четверг: 09:00—17:00",
+   "description": ""
+  },
+  {
+   "source": "google",
+   "id": "13970381128201473129",
+   "name": "Центральный Парк Отдыха города Алматы",
+   "address": "улица Гоголя 1, Алматы 050002, Казахстан",
+   "lat": 43.2612887,
+   "lon": 76.9651653,
+   "category": "Парк развлечений",
+   "rating": 4.7,
+   "reviews": 32821,
+   "url": "https://www.google.com/maps/place/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%9F%D0%B0%D1%80%D0%BA+%D0%9E%D1%82%D0%B4%D1%8B%D1%85%D0%B0+%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/data=!4m7!3m6!1s0x38836e62fb45d533:0xc1e0c39e2b450c69!8m2!3d43.2612887!4d76.9651653!16s%2Fg%2F122_rxb2!19sChIJM9VF-2JugzgRaQxFK57D4ME?authuser=0&hl=ru&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+   "phones": [
+    "+7 727 367 2130"
+   ],
+   "websites": [
+    "https://almatycentralpark.kz/"
+   ],
+   "emails": [
+    "almatycentralpark@gmail.com"
+   ],
+   "socials": {},
+   "hours": "воскресенье: 11:00—20:30; вторник: 11:00—20:30; понедельник: 11:00—20:30; пятница: 11:00—20:30; среда: 11:00—20:30; суббота: 11:00—20:30; четверг: 11:00—20:30",
+   "description": "Большой старинный парк с озером, аттракционами, спортивными площадками, несколькими кафе и прокатом лодок."
+  },
+  {
+   "source": "2gis",
+   "id": "70000001116247554",
+   "name": "Vezem Ala, компания по вывозу мусора",
+   "address": "улица Коктем, 40а/1",
+   "lat": 43.203137,
+   "lon": 76.933837,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 5,
+   "reviews": 25,
+   "url": "https://2gis.kz/almaty/firm/70000001116247554",
+   "phones": [
+    "+77004240303"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/Vezem_ala"
+    ],
+    "whatsapp": [
+     "https://wa.me/77089436775?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "9429940000939171",
+   "name": "Ақ Тәртіп, офис",
+   "address": "микрорайон Коктем-2, 2",
+   "lat": 43.227289,
+   "lon": 76.920331,
+   "category": "Вывоз мусора",
+   "rating": 4.6,
+   "reviews": 487,
+   "url": "https://2gis.kz/almaty/firm/9429940000939171",
+   "phones": [
+    "+77273441918",
+    "+77273441914",
+    "+77719499277",
+    "+77273441917"
+   ],
+   "websites": [
+    "https://www.tartyp.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77770022555?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–12:00, 13:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001074527510",
+   "name": "Грузоперевозки Алматы-Газель",
+   "address": "улица Туркебаева, 174а",
+   "lat": 43.244345,
+   "lon": 76.879799,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 5,
+   "reviews": 14,
+   "url": "https://2gis.kz/almaty/firm/70000001074527510",
+   "phones": [
+    "+77073331996"
+   ],
+   "websites": [
+    "https://tasimaldaw.kz/ru"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77073331996?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "ежедневно 08:00–24:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001061632755",
+   "name": "Доктор санитар, транспортная компания",
+   "address": "улица Толе би, 286/8",
+   "lat": 43.247333,
+   "lon": 76.868559,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 5,
+   "reviews": 249,
+   "url": "https://2gis.kz/almaty/firm/70000001061632755",
+   "phones": [
+    "+77771457035"
+   ],
+   "websites": [
+    "https://doctorsanitar.adverton.kz/ru"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77771457035?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ],
+    "instagram": [
+     "https://instagram.com/gazel.gruz.almaty"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001040221965",
+   "name": "TransPark, транспортная компания",
+   "address": "улица Утеген батыра, 76а",
+   "lat": 43.2425,
+   "lon": 76.859868,
+   "category": "Вывоз мусора, Междугородные автогрузоперевозки",
+   "rating": 2.4,
+   "reviews": 26,
+   "url": "https://2gis.kz/almaty/firm/70000001040221965",
+   "phones": [
+    "+77077520202"
+   ],
+   "websites": [
+    "https://gruzoperevozkialmaty.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/transparkalmaty"
+    ],
+    "whatsapp": [
+     "https://wa.me/77001803700?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001030424426",
+   "name": "Кок-Тюбе, потребительский кооператив собственников домов",
+   "address": "улица Зенкова, 59",
+   "lat": 43.249486,
+   "lon": 76.957541,
+   "category": "Вывоз мусора",
+   "rating": 3.2,
+   "reviews": 49,
+   "url": "https://2gis.kz/almaty/firm/70000001030424426",
+   "phones": [
+    "+77272296518",
+    "+77055556846"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77055556846?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–18:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001080128675",
+   "name": "Багдат, компания по вывозу мусора",
+   "address": "5-й микрорайон, 12",
+   "lat": 43.228134,
+   "lon": 76.861309,
+   "category": "Вывоз мусора",
+   "rating": 5,
+   "reviews": 5,
+   "url": "https://2gis.kz/almaty/firm/70000001080128675",
+   "phones": [
+    "+77470547162",
+    "+77025447796"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/vyvozmusora.ala"
+    ],
+    "whatsapp": [
+     "https://wa.me/77470547162?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77025447796?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001036419117",
+   "name": "Компания, ИП Раша",
+   "address": "улица Жубанова, 1",
+   "lat": 43.236694,
+   "lon": 76.859967,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 3,
+   "reviews": 2,
+   "url": "https://2gis.kz/almaty/firm/70000001036419117",
+   "phones": [
+    "+77273171883",
+    "+77772595159",
+    "+77075743714"
+   ],
+   "websites": [
+    "https://almaty-gruzoperevozki.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77075743714?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77772595159?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001091853473",
+   "name": "Resurs Ysyraptama, головной офис",
+   "address": "улица Макатаева, 117 лит Б",
+   "lat": 43.263578,
+   "lon": 76.927573,
+   "category": "Вывоз мусора",
+   "rating": 1.8,
+   "reviews": 6,
+   "url": "https://2gis.kz/almaty/firm/70000001091853473",
+   "phones": [
+    "+77777157467",
+    "+77000333123"
+   ],
+   "websites": [
+    "https://resurs-ysyraptama.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/resurs.digital"
+    ],
+    "whatsapp": [
+     "https://wa.me/77777157467?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001089105315",
+   "name": "Dailyclean.kz, клининговая компания",
+   "address": "улица Гоголя, 84а",
+   "lat": 43.259035,
+   "lon": 76.937561,
+   "category": "Вывоз мусора, Клининг",
+   "rating": 3.1,
+   "reviews": 2,
+   "url": "https://2gis.kz/almaty/firm/70000001089105315",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77074410034?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ],
+    "instagram": [
+     "https://instagram.com/dailyclean.kz"
+    ]
+   },
+   "hours": "ежедневно 09:00–21:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001100139179",
+   "name": "Tasy.kz, онлайн-сервис по грузоперевозкам и аренде спецтехники",
+   "address": "проспект Райымбека, 481а",
+   "lat": 43.24785,
+   "lon": 76.840662,
+   "category": "Вывоз мусора, Песок и щебень",
+   "rating": 5,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001100139179",
+   "phones": [
+    "+77760006675"
+   ],
+   "websites": [
+    "https://tasy.kz",
+    "https://tasyma.2gis.biz",
+    "https://tasyma.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77760006675?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ],
+    "instagram": [
+     "https://instagram.com/tasy_kz"
+    ],
+    "youtube": [
+     "https://youtube.com/@tasy-kz/shorts"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001111002301",
+   "name": "Выездная компания по грузоперевозкам",
+   "address": "улица Каргалинская, 196",
+   "lat": 43.210015,
+   "lon": 76.833378,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001111002301",
+   "phones": [
+    "+77077471515"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77077471515?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–сб 00:00–24:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001037023400",
+   "name": "Halyk-Cargo, транспортная компания",
+   "address": "проспект Райымбека, 483а",
+   "lat": 43.24826,
+   "lon": 76.838903,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 5,
+   "reviews": 20,
+   "url": "https://2gis.kz/almaty/firm/70000001037023400",
+   "phones": [
+    "+77477291989"
+   ],
+   "websites": [
+    "https://halyk-cargo.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/halyk_cargo.kz"
+    ],
+    "whatsapp": [
+     "https://wa.me/77477291989?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "ежедневно 09:00–23:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001064191912",
+   "name": "Алтын тазалык, компания",
+   "address": "Ангарская улица, 95в",
+   "lat": 43.299835,
+   "lon": 76.904983,
+   "category": "Вывоз мусора",
+   "rating": 2.2,
+   "reviews": 13,
+   "url": "https://2gis.kz/almaty/firm/70000001064191912",
+   "phones": [
+    "+77056452866"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77056452866?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–12:00, 13:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "9429940000802299",
+   "name": "Компания",
+   "address": "улица Джезказганская, 13Б",
+   "lat": 43.255762,
+   "lon": 76.846483,
+   "category": "Вывоз мусора, Городские автогрузоперевозки",
+   "rating": 4.2,
+   "reviews": 5,
+   "url": "https://2gis.kz/almaty/firm/9429940000802299",
+   "phones": [
+    "+77273813716",
+    "+77004518070",
+    "+77016122116",
+    "+77073402060"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77016122116?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77004518070?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77073402060?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001081252192",
+   "name": "Жаңа-Сана, компания по вывозу мусора",
+   "address": "Ангарская улица, 95в",
+   "lat": 43.299835,
+   "lon": 76.904983,
+   "category": "Вывоз мусора",
+   "rating": 3.2,
+   "reviews": 14,
+   "url": "https://2gis.kz/almaty/firm/70000001081252192",
+   "phones": [
+    "+77711717788",
+    "+77715524041",
+    "+77710170004"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77711717788?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77715524041?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77710170004?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–12:00, 13:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "9429940001436431",
+   "name": "Эко Сервис Алматы, компания по вывозу мусора",
+   "address": "Ангарская улица, 95в",
+   "lat": 43.299835,
+   "lon": 76.904983,
+   "category": "Вывоз мусора",
+   "rating": 3.9,
+   "reviews": 11,
+   "url": "https://2gis.kz/almaty/firm/9429940001436431",
+   "phones": [
+    "+77273292920",
+    "+77770077053",
+    "+77717182519"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77770077053?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77717182519?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–12:00, 13:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001101364861",
+   "name": "ЧистоГрад, компания по вывозу мусора",
+   "address": "улица Бухар жырау, 28",
+   "lat": 43.287678,
+   "lon": 76.993939,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001101364861",
+   "phones": [
+    "+77053312991"
+   ],
+   "websites": [
+    "https://chistograd.kz/"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77053312991?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 08:00–18:00; сб 08:00–14:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001074349327",
+   "name": "Выездная служба по вывозу мусора",
+   "address": "улица Алдияр, 29",
+   "lat": 43.246407,
+   "lon": 76.799888,
+   "category": "Вывоз мусора",
+   "rating": 5,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001074349327",
+   "phones": [
+    "+77024456601",
+    "+77081905700"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77024456601?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77081905700?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001093968259",
+   "name": "Алмез, компания по вывозу мусора",
+   "address": "улица Волочаевская, 247в/1",
+   "lat": 43.292766,
+   "lon": 76.973491,
+   "category": "Вывоз мусора",
+   "rating": 3.2,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001093968259",
+   "phones": [
+    "+77072225767",
+    "+77078076773"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/tooalmez"
+    ],
+    "whatsapp": [
+     "https://wa.me/77072225767?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77078076773?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–18:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001113121193",
+   "name": "Kz Aparu",
+   "address": "улица Достык, 19",
+   "lat": 43.217254,
+   "lon": 76.748147,
+   "category": "Вывоз мусора, Песок и щебень",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001113121193",
+   "phones": [
+    "+77717097478",
+    "+77717093968",
+    "+77719294725"
+   ],
+   "websites": [
+    "https://kzaparu.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "youtube": [
+     "https://youtube.com/@KZAparu-g1d"
+    ],
+    "whatsapp": [
+     "https://wa.me/77717093968?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77717097478?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "2gis",
+   "id": "9429940001480036",
+   "name": "Ассенизатор-Илосос, сервисная фирма",
+   "address": "улица Фаризы Онгарсыновой, 38/1",
+   "lat": 43.26836,
+   "lon": 76.801058,
+   "category": "Вывоз мусора, Обращение с жидкими отходами",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/9429940001480036",
+   "phones": [
+    "+77473179030",
+    "+77273179030"
+   ],
+   "websites": [
+    "https://septico.kz",
+    "https://ассенизатор.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77473179030?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "ежедневно 07:00–18:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001100397729",
+   "name": "Компания по вывозу мусора, ИП Эталон",
+   "address": "улица Шемякина, 129",
+   "lat": 43.299635,
+   "lon": 76.964506,
+   "category": "Вывоз мусора",
+   "rating": 2.4,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001100397729",
+   "phones": [
+    "+77770020130"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77770020130?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001100593102",
+   "name": "Компания по вывозу мусора",
+   "address": "улица Кунаева, 65",
+   "lat": 43.23863,
+   "lon": 76.764244,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001100593102",
+   "phones": [
+    "+77073788267"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно 09:00–17:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001089626983",
+   "name": "Batyr Energy",
+   "address": "117-й квартал, 17/4",
+   "lat": 43.26588,
+   "lon": 76.733781,
+   "category": "Вывоз мусора",
+   "rating": 3.2,
+   "reviews": 2,
+   "url": "https://2gis.kz/almaty/firm/70000001089626983",
+   "phones": [
+    "+77076539565",
+    "+77073603566"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77073603566?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77076539565?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–18:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001101444423",
+   "name": "Компания по вывоз мусора",
+   "address": "улица Кудайбердиева, 13",
+   "lat": 43.302918,
+   "lon": 77.044623,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001101444423",
+   "phones": [
+    "+77477813141"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77477813141?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–сб 09:00–13:00, 14:00–17:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001029248164",
+   "name": "Кызыл Гул, компания",
+   "address": "улица Кичикова, 75а",
+   "lat": 43.352368,
+   "lon": 77.059952,
+   "category": "Вывоз мусора, Водоснабжение",
+   "rating": 1.2,
+   "reviews": 5,
+   "url": "https://2gis.kz/almaty/firm/70000001029248164",
+   "phones": [
+    "+77277457096"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 09:00–13:00, 14:00–17:00; сб 09:00–13:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001113958624",
+   "name": "Тазар, компания по вывозу мусора",
+   "address": "улица Малькеева, 68",
+   "lat": 43.305284,
+   "lon": 77.184316,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001113958624",
+   "phones": [
+    "+77076741001",
+    "+77474743016"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77474743016?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–18:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001117836493",
+   "name": "Eurobin Service",
+   "address": "улица Сырым Датулы, 1",
+   "lat": 43.36195,
+   "lon": 77.12381,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001117836493",
+   "phones": [
+    "+77773451111",
+    "+77783461111"
+   ],
+   "websites": [
+    "https://eurobin.kz"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77783461111?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77773451111?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–18:00; сб 09:00–14:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001117735321",
+   "name": "​компания по вывозу мусора, ИП Abm Group",
+   "address": "Кульджинский тракт, 55/4а",
+   "lat": 43.386532,
+   "lon": 77.118458,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001117735321",
+   "phones": [
+    "+77082984496"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77082984496?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–13:00, 14:00–16:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001079823156",
+   "name": "Алуа и К, ​компания по вывозу мусора",
+   "address": "Кульджинский тракт, 55/4а",
+   "lat": 43.386532,
+   "lon": 77.118458,
+   "category": "Вывоз мусора",
+   "rating": 2.4,
+   "reviews": 3,
+   "url": "https://2gis.kz/almaty/firm/70000001079823156",
+   "phones": [
+    "+77273917651"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно 09:00–13:00, 14:00–16:00"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001118884857",
+   "name": "Компания по вывозу мусора",
+   "address": "улица Жибек жолы, 31",
+   "lat": 43.191654,
+   "lon": 76.539009,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001118884857",
+   "phones": [
+    "+77479427663"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 10:00–13:00, 14:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001110742889",
+   "name": "Taza town, компания по утилизации отходов",
+   "address": "Алматинская улица, 1/3",
+   "lat": 43.364629,
+   "lon": 77.483562,
+   "category": "Вывоз мусора, Утилизация отходов и переработка вторсырья",
+   "rating": 1.8,
+   "reviews": 5,
+   "url": "https://2gis.kz/almaty/firm/70000001110742889",
+   "phones": [
+    "+77066602762"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–сб 09:00–18:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001118584130",
+   "name": "Жамбыл Тазалық, Компания по вывозу мусора",
+   "address": "переулок Суюнбая, 190/1",
+   "lat": 43.210956,
+   "lon": 76.319268,
+   "category": "Вывоз мусора",
+   "rating": null,
+   "reviews": null,
+   "url": "https://2gis.kz/almaty/firm/70000001118584130",
+   "phones": [
+    "+77056625336",
+    "+77029099954",
+    "+77772894543"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77029099954?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77772894543?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A",
+     "https://wa.me/77056625336?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%0A%0A%D0%9F%D0%B8%D1%88%D1%83%20%D0%B8%D0%B7%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%202%D0%93%D0%98%D0%A1.%0A%0A"
+    ]
+   },
+   "hours": "пн–пт 09:00–12:00, 14:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001109541748",
+   "name": "Коркем Ел, компания по вывозу мусора",
+   "address": "улица Абая, 51в",
+   "lat": 43.22096,
+   "lon": 76.314646,
+   "category": "Вывоз мусора",
+   "rating": 1,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001109541748",
+   "phones": [
+    "+77277021519"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 09:00–13:00, 14:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001041266098",
+   "name": "Конаев коркейту акимата г. Конаев, предприятие по вывозу мусора",
+   "address": "улица Койчуманова, 4/1",
+   "lat": 43.862915,
+   "lon": 77.057761,
+   "category": "Вывоз мусора",
+   "rating": 2.4,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001041266098",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 08:00–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001102444670",
+   "name": "Конаев коркейту акимата г. Конаев, предприятие по вывозу мусора",
+   "address": "улица Коломина, 2/1",
+   "lat": 43.858642,
+   "lon": 77.074754,
+   "category": "Вывоз мусора",
+   "rating": 1.5,
+   "reviews": 2,
+   "url": "https://2gis.kz/almaty/firm/70000001102444670",
+   "phones": [
+    "+77277242500"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 08:00–12:30, 14:00–17:30; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001062152201",
+   "name": "Капшагай АТО, компания",
+   "address": "Алматинская улица, 1г",
+   "lat": 43.863716,
+   "lon": 77.053333,
+   "category": "Вывоз мусора, Пассажирские транспортные предприятия",
+   "rating": 4.2,
+   "reviews": 4,
+   "url": "https://2gis.kz/almaty/firm/70000001062152201",
+   "phones": [
+    "+77277241002",
+    "+77760879850"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн–пт 08:00–12:00, 13:30–17:00; сб–вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001092695129",
+   "name": "Жаркент Тазалык, компания",
+   "address": "улица Розыбакиева, 17",
+   "lat": 44.167925,
+   "lon": 80.005791,
+   "category": "Вывоз мусора",
+   "rating": 1.4,
+   "reviews": 2,
+   "url": "https://2gis.kz/almaty/firm/70000001092695129",
+   "phones": [
+    "+77473339310"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://instagram.com/zharkent_tazalyq"
+    ]
+   },
+   "hours": "пн–пт 08:00–12:00, 13:30–17:00; сб 08:00–13:00; вс выходной"
+  },
+  {
+   "source": "2gis",
+   "id": "70000001096899270",
+   "name": "Контейнер для мусора",
+   "address": "",
+   "lat": 43.252586,
+   "lon": 76.880828,
+   "category": "Мусорные контейнеры",
+   "rating": 5,
+   "reviews": 1,
+   "url": "https://2gis.kz/almaty/firm/70000001096899270",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "20283472202",
+   "name": "Ақ тәртіп",
+   "address": "Алматы, микрорайон Коктем-2, 2",
+   "lat": 43.227247,
+   "lon": 76.920488,
+   "category": "Вывоз мусора и отходов, офис организации",
+   "rating": 3.9000000953674316,
+   "reviews": 35,
+   "url": "https://yandex.ru/maps/org/20283472202",
+   "phones": [
+    "+77273441917",
+    "+77273441918"
+   ],
+   "websites": [
+    "http://www.tartyp.kz/"
+   ],
+   "emails": [],
+   "socials": {
+    "instagram": [
+     "https://www.instagram.com/ak_tartyp.kz?igsh=YzB2cmtsenV6dTR0"
+    ],
+    "whatsapp": [
+     "https://wa.me/77770022555"
+    ]
+   },
+   "hours": "пн-пт 8:00 AM–5:00 PM, перерыв 12:00 PM–1:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "1022426753",
+   "name": "Тартып",
+   "address": "Алматы, ул. Гали Орманова, 49А",
+   "lat": 43.258778,
+   "lon": 76.975377,
+   "category": "Вывоз мусора и отходов",
+   "rating": 4.5,
+   "reviews": 6,
+   "url": "https://yandex.ru/maps/org/1022426753",
+   "phones": [],
+   "websites": [
+    "http://www.tartyp.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "пн-пт 8:00 AM–5:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "159700363208",
+   "name": "Resurs Ysyraptama",
+   "address": "Алматы, ул. Мукагали Макатаева, 117",
+   "lat": 43.263173,
+   "lon": 76.928119,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/159700363208",
+   "phones": [
+    "+77717542385",
+    "+77000333123",
+    "+77777157467"
+   ],
+   "websites": [
+    "https://resurs-ysyraptama.kz/"
+   ],
+   "emails": [],
+   "socials": {
+    "facebook": [
+     "https://www.facebook.com/resurs.ysyraptama"
+    ],
+    "instagram": [
+     "https://www.instagram.com/resurs.digital/"
+    ]
+   },
+   "hours": "ежедневно, 10:00 AM–6:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "20617856923",
+   "name": "Эко Сервис Алматы",
+   "address": "Алматы, просп. Жибек Жолы, 135",
+   "lat": 43.261291,
+   "lon": 76.92909,
+   "category": "Вывоз мусора и отходов",
+   "rating": 4,
+   "reviews": 2,
+   "url": "https://yandex.ru/maps/org/20617856923",
+   "phones": [],
+   "websites": [
+    "https://eco-almaty.kz/?lang=kk-kz"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно, 10:00 AM–8:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "81862668832",
+   "name": "Вывоз мусора и отходов",
+   "address": "Алматы, ул. Каныша Сатпаева, 90/43",
+   "lat": 43.230286,
+   "lon": 76.879205,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/81862668832",
+   "phones": [
+    "+77475885329"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77475885329"
+    ]
+   },
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "12961948236",
+   "name": "Доктор Санитар",
+   "address": "Алматы, ул. Толе би, 286/8",
+   "lat": 43.247237,
+   "lon": 76.868426,
+   "category": "Вывоз мусора и отходов, утилизация отходов",
+   "rating": 0,
+   "reviews": 2,
+   "url": "https://yandex.ru/maps/org/12961948236",
+   "phones": [
+    "+77771457035"
+   ],
+   "websites": [
+    "https://doctorsanitar.adverton.kz/ru"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77771457035",
+     "https://wa.me/7771457035"
+    ]
+   },
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "119981924609",
+   "name": "Вывоз мусора и отходов",
+   "address": "Алматы, микрорайон Коктем-2, 2",
+   "lat": 43.227211,
+   "lon": 76.920093,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/119981924609",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "141848634696",
+   "name": "Доктор санитар",
+   "address": "Алматы, ул. Толе би, 282",
+   "lat": 43.247848,
+   "lon": 76.870114,
+   "category": "Вывоз мусора и отходов",
+   "rating": 4.199999809265137,
+   "reviews": 1,
+   "url": "https://yandex.ru/maps/org/141848634696",
+   "phones": [
+    "+77771457035"
+   ],
+   "websites": [
+    "https://doctorsanitar.adverton.kz/ru"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77771457035"
+    ]
+   },
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "106234596958",
+   "name": "Вывоз строительного мусора",
+   "address": "Алматы, Жезказганская ул., 13Б",
+   "lat": 43.255701,
+   "lon": 76.846462,
+   "category": "Вывоз мусора и отходов, аренда строительной и спецтехники",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/106234596958",
+   "phones": [
+    "+77016122116"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "72883979504",
+   "name": "Вывоз Мусора",
+   "address": "Алматы, Алатауский район, микрорайон Алгабас, ул. Алдияр, 29",
+   "lat": 43.246259,
+   "lon": 76.799929,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/72883979504",
+   "phones": [
+    "+77024456601"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "107004930541",
+   "name": "ТОО Алмез",
+   "address": "Алматы, Волочаевская ул., 505",
+   "lat": 43.301671,
+   "lon": 76.979035,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/107004930541",
+   "phones": [
+    "+77072225767",
+    "+77073344700",
+    "+77474281899"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/7019466414"
+    ],
+    "instagram": [
+     "https://www.instagram.com/almez.kz"
+    ]
+   },
+   "hours": "пн-пт 9:00 AM–5:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "149164505612",
+   "name": "Компания по вывозу мусора",
+   "address": "Алматы, ул. Шемякина, 129",
+   "lat": 43.299553,
+   "lon": 76.964556,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/149164505612",
+   "phones": [
+    "+77770020130"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77770020130"
+    ]
+   },
+   "hours": "вт,пт 9:00 AM–5:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "97670623977",
+   "name": "Чистый Город",
+   "address": "Алматы, ул. Толе би, 285",
+   "lat": 43.246128,
+   "lon": 76.852957,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/97670623977",
+   "phones": [
+    "+77074470333",
+    "+77273269339"
+   ],
+   "websites": [
+    "http://www.ctown.kz/"
+   ],
+   "emails": [],
+   "socials": {
+    "facebook": [
+     "https://www.facebook.com/1127464674028647",
+     "https://www.facebook.com/ctown.kz"
+    ],
+    "youtube": [
+     "https://www.youtube.com/channel/UCvJceqWbcOyoDZ-PJJ-lgYw?view_as=subscriber"
+    ],
+    "whatsapp": [
+     "https://wa.me/77074470333"
+    ],
+    "vk": [
+     "https://vk.ru/ctownkz"
+    ]
+   },
+   "hours": "пн-чт 8:00 AM–5:00 PM, перерыв 1:00 PM–2:00 PM; пт 8:00 AM–2:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "116862215227",
+   "name": "Алмез",
+   "address": "Алматы, Волочаевская ул., 391",
+   "lat": 43.292465,
+   "lon": 76.972783,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/116862215227",
+   "phones": [
+    "+77072225767"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн-сб 9:00 AM–9:00 PM, перерыв 1:00 PM–2:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "39285161190",
+   "name": "Чистоград",
+   "address": "Алматы, ул. Бухар Жырау, 28",
+   "lat": 43.287851,
+   "lon": 76.993938,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/39285161190",
+   "phones": [
+    "+77053312991"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77053312991"
+    ]
+   },
+   "hours": "пн-сб 7:00 AM–7:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "166610909172",
+   "name": "Эко Сити",
+   "address": "Алматы, ул. Фаризы Онгарсыновой, 200",
+   "lat": 43.246554,
+   "lon": 76.803855,
+   "category": "Вывоз мусора и отходов, утилизация отходов",
+   "rating": 0,
+   "reviews": 1,
+   "url": "https://yandex.ru/maps/org/166610909172",
+   "phones": [
+    "+77073864253",
+    "+77073864269",
+    "+77475908863",
+    "+77472223541"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн-пт 10:00 AM–12:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "46162290067",
+   "name": "Resurs Ysyraptama",
+   "address": "Алматы, ул. Жунисова, 10, корп. 3",
+   "lat": 43.221613,
+   "lon": 76.788775,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/46162290067",
+   "phones": [
+    "+77000333123",
+    "+77777157467"
+   ],
+   "websites": [
+    "http://resurs-ysyraptama.kz/"
+   ],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77777157467"
+    ],
+    "instagram": [
+     "https://instagram.com/resurs.digital"
+    ],
+    "facebook": [
+     "https://www.facebook.com/resurs.ysyraptama"
+    ]
+   },
+   "hours": "пн-пт 9:00 AM–5:30 PM, перерыв 1:00 PM–2:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "17804832415",
+   "name": "Выездная служба по вывозу мусора",
+   "address": "Алматы, улица Бабыра",
+   "lat": 43.295582,
+   "lon": 76.862029,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/17804832415",
+   "phones": [
+    "+77073153064",
+    "+77077193477"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77077193477"
+    ]
+   },
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "155917006345",
+   "name": "Вывоз мусора",
+   "address": "Алматы, ул. Владимира Стасова, 5",
+   "lat": 43.332331,
+   "lon": 76.956575,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/155917006345",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "68420645984",
+   "name": "АК Жол",
+   "address": "Алматы, ул. Серке Кожамкулова, 128",
+   "lat": 43.255616,
+   "lon": 76.917007,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/68420645984",
+   "phones": [
+    "+77273174331",
+    "+77013538285"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": "пн-пт 10:00 AM–6:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "4011163434",
+   "name": "Вывоз мусора и отходов",
+   "address": "Алматы, Алатауский район, микрорайон Алгабас, ул. Алдияр, 29",
+   "lat": 43.246259,
+   "lon": 76.799929,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/4011163434",
+   "phones": [
+    "+77024456601"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "243326457027",
+   "name": "Грузоперевозки Газель Грузчики от ТрансПарк",
+   "address": "Алматы, ул. Утеген батыра, 76А",
+   "lat": 43.24243,
+   "lon": 76.859838,
+   "category": "Переезды, вывоз мусора и отходов",
+   "rating": 4.099999904632568,
+   "reviews": 3,
+   "url": "https://yandex.ru/maps/org/243326457027",
+   "phones": [
+    "+77077520202",
+    "+77021168606",
+    "+77028189291",
+    "+77001773700",
+    "+77001803700",
+    "+77004423700",
+    "+77470559464",
+    "+77004853700"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/87010353382"
+    ],
+    "facebook": [
+     "https://www.facebook.com/109098454115270"
+    ],
+    "instagram": [
+     "https://www.instagram.com/transparkalmaty"
+    ],
+    "tiktok": [
+     "https://www.tiktok.com/@baha_.187.08"
+    ]
+   },
+   "hours": "ежедневно, круглосуточно"
+  },
+  {
+   "source": "yandex",
+   "id": "124743661742",
+   "name": "Грузчиков-Сервис",
+   "address": "Алматы, ул. Байзакова, 90",
+   "lat": 43.258236,
+   "lon": 76.911167,
+   "category": "Сборка мебели, вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 1,
+   "url": "https://yandex.ru/maps/org/124743661742",
+   "phones": [
+    "+77273175009"
+   ],
+   "websites": [
+    "http://gruzchikov-service.kz/"
+   ],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "124924316993",
+   "name": "Компания по вывозу твердых бытовых отходов",
+   "address": "Алматы, ул. Жаркудык, 2",
+   "lat": 43.336466,
+   "lon": 76.80982,
+   "category": "Вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/124924316993",
+   "phones": [
+    "+77026777794"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/77026777794"
+    ]
+   },
+   "hours": "ср-пт 10:00 AM–4:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "5443898407",
+   "name": "Абсолют-м",
+   "address": "Алматы, 2-й микрорайон, 37",
+   "lat": 43.233524,
+   "lon": 76.860709,
+   "category": "Утилизация отходов, вывоз мусора и отходов",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/5443898407",
+   "phones": [
+    "+77164552018"
+   ],
+   "websites": [],
+   "emails": [],
+   "socials": {
+    "whatsapp": [
+     "https://wa.me/+77164552018"
+    ]
+   },
+   "hours": "пн-пт 9:00 AM–6:00 PM"
+  },
+  {
+   "source": "yandex",
+   "id": "22101875791",
+   "name": "Мусорная площадка",
+   "address": "Алматы, микрорайон Самал-1",
+   "lat": 43.23498,
+   "lon": 76.953415,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 1,
+   "url": "https://yandex.ru/maps/org/22101875791",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "38892563237",
+   "name": "Мусорная площадка",
+   "address": "Алматы, просп. Назарбаева, 176",
+   "lat": 43.24079,
+   "lon": 76.949141,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/38892563237",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "66132576193",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Бостандыкский район",
+   "lat": 43.229511,
+   "lon": 76.948753,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/66132576193",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "7231301759",
+   "name": "Мусорная площадка",
+   "address": "Алматы, микрорайон Самал-2",
+   "lat": 43.231758,
+   "lon": 76.95275,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/7231301759",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "3155160172",
+   "name": "Мусорная площадка",
+   "address": "Алматы, улица Жусупбека Елебекова",
+   "lat": 43.222185,
+   "lon": 76.965353,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/3155160172",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "119010122384",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Золотой квадрат",
+   "lat": 43.245865,
+   "lon": 76.950595,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/119010122384",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "23641736774",
+   "name": "Мусорная площадка",
+   "address": "Алматы, микрорайон Самал-2, улица Снегина",
+   "lat": 43.229748,
+   "lon": 76.952801,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/23641736774",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "222445429673",
+   "name": "Мусорная площадка",
+   "address": "Алматы, микрорайон Коктем-1",
+   "lat": 43.228066,
+   "lon": 76.926312,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/222445429673",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "152435511347",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Алмалинский район",
+   "lat": 43.267546,
+   "lon": 76.941505,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/152435511347",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "126508921371",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Золотой квадрат",
+   "lat": 43.24747,
+   "lon": 76.950513,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/126508921371",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "141010072050",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Золотой квадрат",
+   "lat": 43.247144,
+   "lon": 76.946936,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/141010072050",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "97708783808",
+   "name": "Мусорная площадка",
+   "address": "Алматы, улица Кабанбай батыра",
+   "lat": 43.247607,
+   "lon": 76.913555,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/97708783808",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "140397246889",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Золотой квадрат",
+   "lat": 43.255123,
+   "lon": 76.956295,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/140397246889",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "57860956785",
+   "name": "Мусорная площадка",
+   "address": "Алматы, Алмалинский район",
+   "lat": 43.260545,
+   "lon": 76.932774,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/57860956785",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  },
+  {
+   "source": "yandex",
+   "id": "243881063765",
+   "name": "Мусорная площадка",
+   "address": "Алматы, улица Курманбека Жандарбекова",
+   "lat": 43.236811,
+   "lon": 76.898595,
+   "category": "Мусорная площадка",
+   "rating": 0,
+   "reviews": 0,
+   "url": "https://yandex.ru/maps/org/243881063765",
+   "phones": [],
+   "websites": [],
+   "emails": [],
+   "socials": {},
+   "hours": ""
+  }
+ ]
+}
