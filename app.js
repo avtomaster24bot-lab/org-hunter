@@ -435,7 +435,7 @@ function extToEl(it) {
   if (it.websites && it.websites.length) t.website = it.websites.join("; ");
   if (it.emails && it.emails.length) t.email = it.emails.join("; ");
   for (const [k, v] of Object.entries(it.socials || {})) if (v && v.length) t["contact:" + k] = v.join("; ");
-  return { type: it.source, id: it.id, lat: it.lat, lon: it.lon, src: it.source, url: it.url, rating: it.rating, reviews: it.reviews, tags: t };
+  return { type: it.source, id: it.id, lat: it.lat, lon: it.lon, src: it.source, url: it.url, rating: it.rating ? Math.round(it.rating * 10) / 10 : null, reviews: it.reviews, tags: t };
 }
 
 /* ---------- объединение и дубли ---------- */
