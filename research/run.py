@@ -437,7 +437,7 @@ def main():
             log("  ошибка:", e); R = dict(lead); R.update(socials=lead.get("socials") or {}, hooks=[], summary=f"ошибка ресёрча: {e}", message=template_message({**R, "hooks": []}, sender),
                                          kp="", draft_by="шаблон", wa_link="", mailto="", sources=[lead.get("osm_url", "")]); results.append(R)
     xlsx = write_outputs(results, out)
-    print(f"Готово: {len(results)} лидов → {out}/research.csv" + (", research.xlsx" if xlsx else "") + ", research.json, reports/*.md")
+    print(f"Готово, лидов: {len(results)} → {out}/research.csv" + (", research.xlsx" if xlsx else "") + ", research.json, reports/*.md")
 
 if __name__ == "__main__":
     main()
