@@ -145,7 +145,7 @@ def parse_2gis_search(out):
 def research_2gis(lead, slug):
     out, err = run_script("maps_card.py", "2gis-search", lead["name"], "--city", slug, "--top", "8", timeout=60)
     cands = parse_2gis_search(out)
-    if not cands: return {"error": err or "не найдено в 2ГИС"}
+    if not cands: return {"error": "не найдено в 2ГИС" if (not err or "HTTP 404" in err) else err}
     addr = norm(lead.get("address"))
     best = None
     for c in cands:
@@ -357,6 +357,11 @@ def research(lead, args, sender):
         log("  Telegram:", u); R["tg"] = research_telegram(u); src.append(u)
     for u in R["socials"].get("youtube", [])[:1]:
         log("  YouTube:", u); R["yt"] = research_youtube(u); src.append(u)
+    seen_ph, phones = set(), []
+    for p in R["phones"]:
+        d = wa_digits(p)[-10:] or p
+        if d not in seen_ph: seen_ph.add(d); phones.append(p)
+    R["phones"] = phones
     R["hooks"] = hooks_for(R)
     R["summary"] = summary_for(R)
     d = llm_draft(R, sender) if not args.no_llm else None

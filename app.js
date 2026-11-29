@@ -106,7 +106,7 @@ const NAME_KEYS = "^(name|name:ru|name:kk|name:en|official_name|alt_name|short_n
 const BIZ_KEYS = "^(shop|office|craft|amenity|industrial|company|healthcare|leisure|tourism|service|landuse)$";
 const CONTACT_KEYS = "^(contact:)?(phone|mobile|website|email|instagram|whatsapp|telegram)$";
 const STOP = new Set("и в во на для по с со к из от у о об а или услуги услуга компания компании фирма фирмы тоо ооо ип г город частный частные недорого дешево дёшево круглосуточно срочно 24 24/7 лучший лучшие".split(" "));
-const ENDINGS = "ями ами ого его ому ему ыми ими ией иях ах ях ов ев ей ой ий ый ая яя ое ее ые ие ую юю ам ям ом ем ки ка ку ке а я ы и у ю е о ь".split(" ");
+const ENDINGS = "ями ами ого его ому ему ыми ими ией иях ах ях ов ев ей ой ий ый ая яя ое ее ые ие ую юю ам ям ом ем а я ы и у ю е о ь".split(" ");
 const TRL = { а:"a",б:"b",в:"v",г:"g",д:"d",е:"e",ё:"e",ж:"zh",з:"z",и:"i",й:"y",к:"k",л:"l",м:"m",н:"n",о:"o",п:"p",р:"r",с:"s",т:"t",у:"u",ф:"f",х:"h",ц:"ts",ч:"ch",ш:"sh",щ:"sch",ъ:"",ы:"y",ь:"",э:"e",ю:"yu",я:"ya" };
 const translit = w => [...w].map(c => TRL[c] ?? c).join("");
 function stem(w) {
@@ -120,32 +120,35 @@ function lev(a, b) { if (Math.abs(a.length - b.length) > 2) return 9; const d = 
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
   return d[a.length][b.length]; }
 const words = s => s.toLowerCase().replace(/ё/g, "е").split(/[\s,.;:\/()«»"'+-]+/).filter(w => w && !STOP.has(w));
+const GENERIC = new Set("салон ремонт продаж продажа магазин центр сервис услуг изготовлени установк мастер компани оптом заказ доставк аренд прокат".split(" "));
 function catScore(it, kw) {
   const k = kw.toLowerCase().replace(/ё/g, "е").trim(); let sc = 0;
   const trig = [...it.k, it.n.toLowerCase()];
   if (it.k.includes(k)) return 100;
-  for (const t of trig) if (k.length >= 4 && (t.includes(k) || k.includes(t))) sc = Math.max(sc, 80);
-  const kws = words(k).map(stem).filter(x => x.length >= 3);
+  for (const t of trig) if (k.length >= 4 && (t.includes(k) || (k.includes(t) && t.length >= k.length * 0.6))) sc = Math.max(sc, 80);
+  let kws = words(k).map(stem).filter(x => x.length >= 3);
+  const spec = kws.filter(w => !GENERIC.has(w)); if (spec.length) kws = spec;   // «ремонт холодильников» — ищем по «холодильник», не по «ремонт»
   for (const w of kws) {
     for (const t of trig) for (const tw of words(t)) {
       const ts = stem(tw);
-      if (w.length >= 4 && (tw.startsWith(w) || ts === w || (ts.length >= 4 && w.startsWith(ts)))) sc = Math.max(sc, 60);
+      if (w.length >= 4 && (tw.startsWith(w) || ts === w || (ts.length >= 5 && w.length - ts.length <= 2 && w.startsWith(ts)))) sc = Math.max(sc, 60);
       else if (w.length >= 5 && lev(w, ts) <= (w.length >= 7 ? 2 : 1)) sc = Math.max(sc, 45);
     }
-    for (const st of it.s || []) { const x = st.replace(/\$$/, ""); if (x.length >= 4 && w.length >= 4 && (x.startsWith(w) || w.startsWith(x))) sc = Math.max(sc, 55); }
+    for (const st of it.s || []) { const x = st.replace(/\$$/, ""); if (x.length >= 4 && w.length >= 4 && (x.startsWith(w) || (w.startsWith(x) && w.length - x.length <= 3))) sc = Math.max(sc, 55); }
   }
   return sc;
 }
 function expandQuery(keyword, cat) {
   const all = window.CATEGORIES.flatMap(g => g.items).filter(it => it.id !== "any_shop" && it.id !== "company");
-  let used = [], sugg = [], stems = [];
-  if (cat) used = [cat];
+  let used = [], sugg = [], stems = [], strong = [];
+  if (cat) { used = [cat]; strong = [cat]; }
   if (keyword) {
     const ws = words(keyword);
     stems = ws.map(w => w.length <= 3 ? w + "$" : stem(w));
     if (!cat) {
       const scored = all.map(it => [it, catScore(it, keyword)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
       used = scored.filter(x => x[1] >= 50).slice(0, 4).map(x => x[0]);
+      strong = scored.filter(x => x[1] >= 80).map(x => x[0]);
       sugg = scored.filter(x => x[1] < 50).slice(0, 4).map(x => x[0]);
     }
   }
@@ -153,7 +156,9 @@ function expandQuery(keyword, cat) {
   for (const c of used) for (const r of c.rel || []) { const it = CAT_BY_ID[r]; if (it && !used.includes(it) && !sugg.includes(it)) sugg.push(it); }
   const tr = stems.filter(x => /[а-я]/.test(x) && x.length >= 5 && !x.includes(" ")).map(x => translit(x.replace(/\$$/, "")));
   stems = [...new Set([...stems, ...tr].map(x => x.toLowerCase().replace(/ё/g, "е")).filter(x => x.replace(/\$$/, "").length >= 2))].slice(0, 45);
-  const syn = [...new Set([keyword, ...used.flatMap(c => c.k.slice(0, 4))].filter(Boolean))].slice(0, 8);
+  const src = keyword ? strong : used;   // синонимы для справочников — только у точно совпавших направлений
+  const phr = src.flatMap(c => c.k).filter(t => t.includes(" ") || t.length >= 8);
+  const syn = [...new Set([keyword, ...phr, ...src.flatMap(c => c.k)].filter(Boolean).map(t => t.trim()))].filter((t, i, a) => a.findIndex(x => x.toLowerCase() === t.toLowerCase()) === i).slice(0, 8);
   return { used, sugg: sugg.slice(0, 6), stems, syn };
 }
 function stemRx(stems) {
