@@ -125,7 +125,11 @@ function buildQuery(o) {
   return `[out:json][timeout:90];\n${decl}(\n${lines.join("\n")}\n);\nout center tags ${o.cap};`;
 }
 // «Хеджированный» запрос: начинаем с первого сервера, если он молчит 9 с — параллельно подключаем следующий.
-function overpass(q, onTry) {
+async function overpass(q, onTry) {
+  try { return await overpassRound(q, onTry); }
+  catch (e) { onTry && onTry(-1); await sleep(3000); return await overpassRound(q, onTry); } // второй круг по всем серверам
+}
+function overpassRound(q, onTry) {
   return new Promise((resolve, reject) => {
     const ctls = []; let done = false, failed = 0, started = 0, lastErr = null, timer = null;
     const finishErr = () => { if (!done && failed === OVERPASS.length) { done = true;
@@ -135,7 +139,7 @@ function overpass(q, onTry) {
       const i = started++, url = OVERPASS[i], ctl = new AbortController(); ctls.push(ctl);
       onTry && onTry(i, url);
       const t = setTimeout(() => ctl.abort(), 110000);
-      clearTimeout(timer); timer = setTimeout(startNext, 9000);
+      clearTimeout(timer); timer = setTimeout(startNext, 7000);
       fetch(url, { method: "POST", body: "data=" + enc(q), headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal: ctl.signal })
         .then(async r => { if (!r.ok) throw new Error("HTTP " + r.status); const j = await r.json();
           if (j.remark && /error|timed out|out of memory/i.test(j.remark) && !(j.elements || []).length) throw new Error(j.remark.slice(0, 120));
@@ -359,7 +363,7 @@ async function search(ev) {
       fSite: $("#fSite").checked, fPhone: $("#fPhone").checked, fSocial: $("#fSocial").checked });
     console.log(q);
     const t0 = Date.now();
-    const data = await overpass(q, i => setStatus(`<span class="spin"></span>Сканирую OpenStreetMap: ${cat ? cat.n : "«" + keyword + "»"} в ${esc(cityName)}…` + (i ? ` (подключаю резервный сервер №${i + 1})` : "")));
+    const data = await overpass(q, i => setStatus(`<span class="spin"></span>Сканирую OpenStreetMap: ${cat ? cat.n : "«" + keyword + "»"} в ${esc(cityName)}…` + (i < 0 ? " (серверы перегружены, пробую ещё раз…)" : i ? ` (подключаю резервный сервер №${i + 1})` : "")));
     const seen = new Set(); STATE.selected.clear();
     STATE.capHit = (data.elements || []).length >= cap;
     STATE.all = (data.elements || []).filter(e => e.tags && !seen.has(e.type + e.id) && seen.add(e.type + e.id)).map(e => parse(e, ctx));
