@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Охотник — сканер организаций</title>
+<meta name="description" content="Поиск организаций по городу и направлению деятельности: сайт, телефоны, адрес, соцсети, часы работы.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>🎯 Охотник <span>сканер организаций</span></h1>
+    <p class="sub">Введите город и направление — получите список компаний с сайтами, телефонами, адресами и соцсетями.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="form" class="panel" autocomplete="off">
+    <div class="grid">
+      <label class="fld">
+        <span>Город</span>
+        <input id="city" required placeholder="Например: Алматы" list="cityList">
+        <datalist id="cityList">
+          <option>Алматы</option><option>Астана</option><option>Шымкент</option><option>Караганда</option>
+          <option>Актобе</option><option>Тараз</option><option>Павлодар</option><option>Усть-Каменогорск</option>
+          <option>Семей</option><option>Атырау</option><option>Костанай</option><option>Актау</option>
+          <option>Кызылорда</option><option>Уральск</option><option>Петропавловск</option><option>Талдыкорган</option>
+          <option>Москва</option><option>Санкт-Петербург</option><option>Новосибирск</option><option>Екатеринбург</option>
+          <option>Бишкек</option><option>Ташкент</option>
+        </datalist>
+      </label>
+      <label class="fld">
+        <span>Направление деятельности</span>
+        <select id="category"><option value="">— любое / только по ключевому слову —</option></select>
+      </label>
+      <label class="fld">
+        <span>Ключевое слово <small>(название, вид деятельности)</small></span>
+        <input id="keyword" placeholder="Например: шиномонтаж, кальян, Toyota">
+      </label>
+    </div>
+
+    <details class="more">
+      <summary>Дополнительные параметры</summary>
+      <div class="grid">
+        <label class="fld">
+          <span>Район / улица <small>(центр поиска, необязательно)</small></span>
+          <input id="district" placeholder="Например: Бостандыкский район или ул. Абая">
+        </label>
+        <label class="fld">
+          <span>Радиус</span>
+          <select id="radius">
+            <option value="0">Весь город</option>
+            <option value="1000">1 км</option><option value="2000">2 км</option>
+            <option value="5000">5 км</option><option value="10000">10 км</option>
+            <option value="25000">25 км</option><option value="50000">50 км</option>
+          </select>
+        </label>
+        <label class="fld">
+          <span>Максимум результатов</span>
+          <select id="limit">
+            <option>50</option><option selected>200</option><option>500</option><option>1000</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid" style="margin-top:12px">
+        <label class="fld"><span>Ваше имя <small>(для готовых сообщений)</small></span><input id="myName" placeholder="Например: Алексей"></label>
+        <label class="fld"><span>Чем вы занимаетесь <small>(для сообщений и КП)</small></span><input id="myOffer" placeholder="Например: делаю сайты и рекламу для автосервисов"></label>
+        <label class="fld"><span>Ваш контакт <small>(необязательно)</small></span><input id="myContact" placeholder="+7 700 000 00 00 / @telegram"></label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="fSite"> только с сайтом</label>
+        <label><input type="checkbox" id="fPhone"> только с телефоном</label>
+        <label><input type="checkbox" id="fSocial"> только с соцсетями</label>
+        <label><input type="checkbox" id="fNamed" checked> только с названием</label>
+      </div>
+    </details>
+
+    <div class="actions">
+      <button type="submit" id="go" class="btn primary">🔍 Найти организации</button>
+      <span id="status" class="status" aria-live="polite"></span>
+    </div>
+  </form>
+
+  <section id="deep" class="panel hidden">
+    <h2>🔎 Глубокий поиск</h2>
+    <p class="muted">OpenStreetMap знает не все компании. Тот же запрос в других справочниках:</p>
+    <div id="deepLinks" class="chips"></div>
+  </section>
+
+  <section id="resultsBox" class="hidden">
+    <div id="stats" class="stats"></div>
+    <div id="map" class="map"></div>
+    <div class="toolbar panel">
+      <input id="filterText" placeholder="Фильтр по найденному…">
+      <select id="sort">
+        <option value="score">Сначала самые полные</option>
+        <option value="name">По названию (А–Я)</option>
+        <option value="dist">Ближе к центру поиска</option>
+      </select>
+      <button type="button" id="csv" class="btn">⬇️ CSV (Excel)</button>
+      <button type="button" id="copy" class="btn">📋 Копировать</button>
+    </div>
+    <div class="toolbar panel leadsbar">
+      <span><b>Лиды:</b> отмечайте ☑ организации в карточках — выбрано <b id="selCount">0</b></span>
+      <button type="button" id="selAll" class="btn">☑ Выбрать все показанные</button>
+      <button type="button" id="selNone" class="btn">✖ Снять</button>
+      <button type="button" id="leadsJson" class="btn primary small">⬇️ Лиды JSON → ресёрч</button>
+      <button type="button" id="leadsCsv" class="btn">⬇️ Лиды CSV</button>
+      <a class="muted small" href="https://github.com/avtomaster24bot-lab/org-hunter#ресёрч-лидов-и-кп" target="_blank" rel="noopener">как запустить ресёрч и КП →</a>
+    </div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <footer class="note">
+    Данные: © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+    (ODbL), поиск — Nominatim и Overpass API. Покрытие зависит от города: в Казахстане многие компании
+    отмечены без телефонов и сайтов — используйте кнопки «Найти в 2GIS / Google / Instagram» на карточке.
+    Всё работает прямо в браузере, без регистрации.
+  </footer>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="categories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

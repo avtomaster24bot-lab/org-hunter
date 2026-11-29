@@ -1,0 +1,94 @@
+name: Ресёрч лидов и КП
+
+on:
+  workflow_dispatch:
+    inputs:
+      leads_path:
+        description: "Путь к файлу лидов в репозитории (JSON/CSV с сайта). Игнорируется, если заполнено поле ниже"
+        required: false
+        default: "research/leads/example_almaty_autoservice.json"
+      leads_content:
+        description: "ИЛИ вставьте сюда содержимое leads.json целиком"
+        required: false
+        default: ""
+      sender_name:
+        description: "Ваше имя для сообщений (если пусто — из файла лидов)"
+        required: false
+      sender_offer:
+        description: "Чем вы занимаетесь (если пусто — из файла лидов)"
+        required: false
+      sender_contact:
+        description: "Ваш контакт (необязательно)"
+        required: false
+      use_maps:
+        description: "Проверять 2ГИС и Яндекс Карты"
+        type: boolean
+        default: true
+      limit:
+        description: "Максимум лидов за запуск"
+        default: "30"
+      commit_results:
+        description: "Закоммитить таблицу в research/results/"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Подготовить файл лидов
+        id: leads
+        env:
+          LEADS_CONTENT: ${{ inputs.leads_content }}
+          LEADS_PATH: ${{ inputs.leads_path }}
+        run: |
+          if [ -n "$LEADS_CONTENT" ]; then
+            mkdir -p research/leads
+            f="research/leads/input_$(date +%Y%m%d_%H%M%S).json"
+            printf '%s' "$LEADS_CONTENT" > "$f"
+          else
+            f="$LEADS_PATH"
+          fi
+          test -f "$f" || { echo "Файл лидов не найден: $f"; exit 1; }
+          echo "file=$f" >> "$GITHUB_OUTPUT"
+          echo "out=research/results/$(date +%Y-%m-%d_%H%M)_run${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
+      - name: Ресёрч
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          SENDER_NAME: ${{ inputs.sender_name }}
+          SENDER_OFFER: ${{ inputs.sender_offer }}
+          SENDER_CONTACT: ${{ inputs.sender_contact }}
+        run: |
+          [ -z "$LLM_BASE_URL" ] && unset LLM_BASE_URL
+          [ -z "$LLM_MODEL" ] && unset LLM_MODEL
+          args=("${{ steps.leads.outputs.file }}" --out "${{ steps.leads.outputs.out }}" --limit "${{ inputs.limit }}")
+          [ -n "$SENDER_NAME" ] && args+=(--name "$SENDER_NAME")
+          [ -n "$SENDER_OFFER" ] && args+=(--offer "$SENDER_OFFER")
+          [ -n "$SENDER_CONTACT" ] && args+=(--contact "$SENDER_CONTACT")
+          [ "${{ inputs.use_maps }}" = "false" ] && args+=(--no-maps)
+          python3 research/run.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-table
+          path: ${{ steps.leads.outputs.out }}
+      - name: Закоммитить результат
+        if: ${{ inputs.commit_results }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/results research/leads
+          git commit -m "Ресёрч лидов: ${{ steps.leads.outputs.out }}" || echo "нечего коммитить"
+          git push
