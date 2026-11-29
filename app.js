@@ -209,6 +209,7 @@ let STATE = { all: [], shown: [], ctx: null, selected: new Set() }, map, layer;
 function initMap() {
   if (map) return;
   map = L.map("map", { scrollWheelZoom: false });
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>'); // без флага в подписи
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" }).addTo(map);
   layer = L.layerGroup().addTo(map);
 }
@@ -426,7 +427,7 @@ function syncMsgLinks(box, txt, o) {
 }
 
 /* ---------- лиды ---------- */
-function updSel() { $("#selCount").textContent = STATE.selected.size; }
+function updSel() { $("#selCount").textContent = STATE.selected.size; const r = $("#reconN"); if (r) r.textContent = STATE.selected.size; }
 function selectedLeads() {
   const ids = STATE.selected; const list = STATE.all.filter(o => ids.has(o.id));
   return list.map(o => { const soc = {}; for (const s of o.socials) (soc[s.key] = soc[s.key] || []).push(s.url);
@@ -478,6 +479,8 @@ $("#list").addEventListener("click", async e => {
       rev.parentElement.textContent = "≈ " + (r.display_name || "не удалось определить").split(",").slice(0, 4).join(","); o.address = o.address || ("≈ " + (r.display_name || "")); }
     catch (err) { rev.textContent = "ошибка, ещё раз"; rev.disabled = false; } }
 });
+
+window.OH = { selectedLeads, me, esc, enc, waNumber, STATE, plural, updSel };
 
 /* восстановление из ссылки */
 (function restore() {

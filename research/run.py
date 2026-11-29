@@ -422,12 +422,13 @@ def main():
     ap.add_argument("--out", help="папка результата (по умолчанию research/results/<дата>)")
     ap.add_argument("--name", help="ваше имя для сообщения"); ap.add_argument("--offer", help="чем вы занимаетесь"); ap.add_argument("--contact", help="ваш контакт")
     ap.add_argument("--limit", type=int, default=30, help="максимум лидов за запуск (по умолчанию 30)")
+    ap.add_argument("--run-id", default="", help="ID запуска (папка run_<id>, запись в results/index.json)")
     ap.add_argument("--no-maps", action="store_true", help="не ходить в 2ГИС и Яндекс Карты"); ap.add_argument("--no-llm", action="store_true", help="не использовать LLM даже при наличии ключа")
     args = ap.parse_args()
     leads, meta = load_leads(args.leads)
     s0 = meta.get("sender") or {}
     sender = {"name": args.name or s0.get("name", ""), "offer": args.offer or s0.get("offer", ""), "contact": args.contact or s0.get("contact", "")}
-    out = Path(args.out) if args.out else ROOT / "results" / datetime.datetime.now().strftime("%Y-%m-%d_%H%M")
+    out = Path(args.out) if args.out else ROOT / "results" / (f"run_{args.run_id}" if args.run_id else datetime.datetime.now().strftime("%Y-%m-%d_%H%M"))
     if not SCRIPTS.exists(): log("ВНИМАНИЕ: подмодуль prospect-research-kp не загружен (git submodule update --init) — часть проверок будет пропущена.")
     results = []
     for i, lead in enumerate(leads[:args.limit], 1):
@@ -437,6 +438,16 @@ def main():
             log("  ошибка:", e); R = dict(lead); R.update(socials=lead.get("socials") or {}, hooks=[], summary=f"ошибка ресёрча: {e}", message=template_message({**R, "hooks": []}, sender),
                                          kp="", draft_by="шаблон", wa_link="", mailto="", sources=[lead.get("osm_url", "")]); results.append(R)
     xlsx = write_outputs(results, out)
+    meta_out = {"run_id": args.run_id, "dir": out.name, "finished_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                "city": meta.get("city", ""), "query": meta.get("query", ""), "count": len(results), "names": [R["name"] for R in results][:30],
+                "xlsx": bool(xlsx), "draft_by": sorted({R["draft_by"] for R in results})}
+    (out / "meta.json").write_text(json.dumps(meta_out, ensure_ascii=False, indent=1), encoding="utf-8")
+    idx_path = ROOT / "results" / "index.json"
+    if out.parent.resolve() == idx_path.parent.resolve():
+        try: idx = json.loads(idx_path.read_text(encoding="utf-8"))
+        except Exception: idx = []
+        idx = [m for m in idx if m.get("dir") != out.name] + [meta_out]
+        idx_path.write_text(json.dumps(idx[-200:], ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Готово, лидов: {len(results)} → {out}/research.csv" + (", research.xlsx" if xlsx else "") + ", research.json, reports/*.md")
 
 if __name__ == "__main__":

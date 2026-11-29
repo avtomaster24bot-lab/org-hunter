@@ -1,4 +1,5 @@
 name: Ресёрч лидов и КП
+run-name: "Ресёрч лидов и КП ${{ inputs.client_tag }}"
 
 on:
   workflow_dispatch:
@@ -27,6 +28,10 @@ on:
       limit:
         description: "Максимум лидов за запуск"
         default: "30"
+      client_tag:
+        description: "Служебная метка запуска (ставит сайт)"
+        required: false
+        default: ""
       commit_results:
         description: "Закоммитить таблицу в research/results/"
         type: boolean
@@ -34,6 +39,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: research-results
+  cancel-in-progress: false
 
 jobs:
   research:
@@ -62,7 +71,7 @@ jobs:
           fi
           test -f "$f" || { echo "Файл лидов не найден: $f"; exit 1; }
           echo "file=$f" >> "$GITHUB_OUTPUT"
-          echo "out=research/results/$(date +%Y-%m-%d_%H%M)_run${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
+          echo "out=research/results/run_${GITHUB_RUN_ID}" >> "$GITHUB_OUTPUT"
       - name: Ресёрч
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -74,7 +83,7 @@ jobs:
         run: |
           [ -z "$LLM_BASE_URL" ] && unset LLM_BASE_URL
           [ -z "$LLM_MODEL" ] && unset LLM_MODEL
-          args=("${{ steps.leads.outputs.file }}" --out "${{ steps.leads.outputs.out }}" --limit "${{ inputs.limit }}")
+          args=("${{ steps.leads.outputs.file }}" --out "${{ steps.leads.outputs.out }}" --limit "${{ inputs.limit }}" --run-id "${GITHUB_RUN_ID}")
           [ -n "$SENDER_NAME" ] && args+=(--name "$SENDER_NAME")
           [ -n "$SENDER_OFFER" ] && args+=(--offer "$SENDER_OFFER")
           [ -n "$SENDER_CONTACT" ] && args+=(--contact "$SENDER_CONTACT")
@@ -91,4 +100,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research/results research/leads
           git commit -m "Ресёрч лидов: ${{ steps.leads.outputs.out }}" || echo "нечего коммитить"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

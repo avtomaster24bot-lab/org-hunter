@@ -1,0 +1,90 @@
+name: Глубокий поиск
+run-name: "Глубокий поиск ${{ inputs.city }} · ${{ inputs.terms }} ${{ inputs.client_tag }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Город (например, Алматы)"
+        required: true
+      terms:
+        description: "Запрос и синонимы через запятую (до 5): вывоз мусора, вывоз КГМ"
+        required: true
+      lat:
+        description: "Широта центра (ставит сайт)"
+        default: ""
+      lon:
+        description: "Долгота центра (ставит сайт)"
+        default: ""
+      limit:
+        description: "Максимум организаций с каждой площадки"
+        default: "40"
+      sources:
+        description: "Площадки: google,2gis,yandex"
+        default: "google,2gis,yandex"
+      client_tag:
+        description: "Служебная метка запуска (ставит сайт)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deep-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  deep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Google Карты (gosom/google-maps-scraper)
+        if: contains(inputs.sources, 'google')
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          CITY: ${{ inputs.city }}
+          TERMS: ${{ inputs.terms }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          mkdir -p gmaps
+          python3 - <<'PY'
+          import os
+          terms = [t.strip() for t in os.environ["TERMS"].split(",") if t.strip()][:3]
+          open("gmaps/queries.txt", "w").write("\n".join(f"{t} {os.environ['CITY']}" for t in terms) + "\n")
+          PY
+          cat gmaps/queries.txt
+          depth=$(( ${LIMIT:-40} / 20 + 1 )); [ $depth -gt 6 ] && depth=6
+          docker run --rm -v "$PWD/gmaps:/out" gosom/google-maps-scraper \
+            -input /out/queries.txt -results /out/results.jsonl -json -lang ru -depth $depth -c 4 -email -exit-on-inactivity 2m || true
+          wc -l gmaps/results.jsonl || true
+      - name: 2ГИС + Яндекс Карты, сборка результата
+        env:
+          CITY: ${{ inputs.city }}
+          TERMS: ${{ inputs.terms }}
+          LAT: ${{ inputs.lat }}
+          LON: ${{ inputs.lon }}
+          LIMIT: ${{ inputs.limit }}
+          SOURCES: ${{ inputs.sources }}
+        run: |
+          args=(--city "$CITY" --terms "$TERMS" --limit "${LIMIT:-40}" --out "deep/results/run_${GITHUB_RUN_ID}" --run-id "${GITHUB_RUN_ID}" --sources "$SOURCES")
+          [ -n "$LAT" ] && args+=(--lat "$LAT" --lon "$LON")
+          [ -f gmaps/results.jsonl ] && args+=(--gmaps-jsonl gmaps/results.jsonl)
+          python3 deep/deep_search.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deep-results
+          path: deep/results/run_${{ github.run_id }}
+      - name: Закоммитить результат
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep/results
+          git commit -m "Глубокий поиск: ${{ inputs.city }} · ${{ inputs.terms }}" || echo "нечего коммитить"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 8 + 3)); done

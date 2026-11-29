@@ -84,6 +84,44 @@
     </div>
   </form>
 
+  <section id="reconBox" class="panel">
+    <div class="rhead">
+      <h2>🕵️ Разведка и КП</h2>
+      <span><button type="button" class="btn small ghConnect" id="ghBtn">🔑 Подключить GitHub</button>
+      <button type="button" class="btn small" id="myRunsBtn">📂 Мои разведки</button></span>
+    </div>
+    <p class="muted small" id="reconHint">Отметьте организации галочкой «в лиды» и нажмите «🔎 Разведать» — сайт сам запустит проверку сайта, 2ГИС, Яндекс Карт, Telegram и YouTube и покажет готовые сообщения и план КП прямо здесь.</p>
+    <div id="reconStatus" class="hidden"></div>
+    <div id="myRuns" class="hidden"></div>
+    <div id="reconResults"></div>
+  </section>
+
+  <dialog id="ghDlg">
+    <form method="dialog" class="dlg">
+      <h2>🔑 Подключить GitHub</h2>
+      <p class="small">Нужно один раз. Ключ хранится <b>только в этом браузере</b> и даёт доступ только к запуску разведки в репозитории org-hunter.</p>
+      <ol class="steps small">
+        <li>Откройте <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (войдите в аккаунт <b>avtomaster24bot-lab</b>).</li>
+        <li><b>Token name</b> — например «Охотник»; <b>Expiration</b> — 90 days (или дольше).</li>
+        <li><b>Resource owner</b> — avtomaster24bot-lab.</li>
+        <li><b>Repository access</b> → <b>Only select repositories</b> → выберите <b>org-hunter</b>.</li>
+        <li><b>Permissions → Repository permissions</b> (если видите кнопку <b>Add permissions</b> — нажмите её и отметьте нужные):
+          <br>• <b>Actions</b> → <b>Read and write</b>
+          <br>• <b>Contents</b> → <b>Read-only</b>
+          <br><span class="muted">(Metadata: Read-only включится сам. Больше ничего не отмечайте.)</span></li>
+        <li>Внизу нажмите <b>Generate token</b>, затем ещё раз <b>Generate token</b> в окне подтверждения.</li>
+        <li>Скопируйте ключ (начинается с <code>github_pat_</code>) и вставьте сюда:</li>
+      </ol>
+      <input id="ghToken" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+      <div id="ghState" class="small"></div>
+      <div class="actions">
+        <button type="button" class="btn primary small" id="ghSave">Сохранить и проверить</button>
+        <button type="button" class="btn small" id="ghDel">Отключить</button>
+        <button value="close" class="btn small">Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+
   <section id="deep" class="panel hidden">
     <h2>🔎 Глубокий поиск</h2>
     <p class="muted">OpenStreetMap знает не все компании. Тот же запрос в других справочниках:</p>
@@ -107,9 +145,10 @@
       <span><b>Лиды:</b> отмечайте ☑ организации в карточках — выбрано <b id="selCount">0</b></span>
       <button type="button" id="selAll" class="btn">☑ Выбрать все показанные</button>
       <button type="button" id="selNone" class="btn">✖ Снять</button>
-      <button type="button" id="leadsJson" class="btn primary small">⬇️ Лиды JSON → ресёрч</button>
+      <button type="button" id="recon" class="btn primary small">🔎 Разведать (<span id="reconN">0</span>)</button>
+      <button type="button" id="leadsJson" class="btn small">⬇️ Лиды JSON</button>
       <button type="button" id="leadsCsv" class="btn">⬇️ Лиды CSV</button>
-      <a class="muted small" href="https://github.com/avtomaster24bot-lab/org-hunter#ресёрч-лидов-и-кп" target="_blank" rel="noopener">как запустить ресёрч и КП →</a>
+      <button type="button" class="btn small ghConnect">⚙️ GitHub</button>
     </div>
     <div id="list" class="list"></div>
   </section>
@@ -125,5 +164,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="categories.js"></script>
 <script src="app.js"></script>
+<script src="research.js"></script>
 </body>
 </html>
