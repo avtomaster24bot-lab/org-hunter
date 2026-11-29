@@ -220,7 +220,7 @@ def hooks_for(R):
         add("no_site_strong" if strong else "no_site", "Нет своего сайта" + (" при сильной карточке в 2ГИС" if strong else ""),
             "сайт/лендинг с записью и ценами — забирать клиентов из поиска, а не только с карт", f"2ГИС: ★{g.get('rating')} / {g.get('reviews')} отзывов" if g.get("reviews") else "сайта нет в OSM и 2ГИС", 10)
     elif s and (st.startswith("не открывается") or st[:1] in ("4", "5")):
-        add("site_down", f"Сайт не открывается ({st})", "починить/перезапустить сайт — переходы с карт и рекламы сейчас теряются", s.get("url", ""), 10)
+        add("site_down", f"Сайт {st}" if st.startswith("не открывается") else f"Сайт не открывается (HTTP {st})", "починить/перезапустить сайт — переходы с карт и рекламы сейчас теряются", s.get("url", ""), 10)
     elif s:
         if not s.get("booking") and not s.get("has_form") and not s.get("shop"):
             add("no_form", "На главной нет формы/онлайн-записи", "кнопка записи/заявки (WhatsApp, форма, онлайн-запись) — меньше потерянных обращений", s.get("final_url", ""), 7)
