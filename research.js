@@ -190,6 +190,88 @@ $("#myRunsBtn").addEventListener("click", async () => {
   } catch (e) { box.innerHTML = `<p class="bad">Не удалось загрузить список: ${esc(e.message)}</p>`; }
 });
 
+/* ---------- «Глубокий поиск»: Google Карты + 2ГИС + Яндекс через GitHub Actions ---------- */
+const DWF = "deep.yml", DEEP_EST = 300;
+const dkey = (ctx, terms) => "oh:deep:" + (ctx.cityName + "|" + terms).toLowerCase();
+let deepCur = null; // ключ текущего поиска
+function dpanel(html) { $("#deepPanel").innerHTML = html; }
+function deepHead(extra) {
+  const auto = localStorage.getItem("oh:deepAuto") !== "0";
+  return `<div class="row1"><b>🌐 Глубокий поиск</b><span class="muted small">Google Карты + 2ГИС + Яндекс Карты, ≈3–6 мин, результаты добавятся в список ниже</span></div>
+    <div class="row1"><button type="button" class="btn primary small" id="deepGo">🌐 ${extra === "again" ? "Обновить глубокий поиск" : "Запустить глубокий поиск"}</button>
+    <label class="small"><input type="checkbox" id="deepAuto" ${auto ? "checked" : ""} style="width:auto;min-height:0"> запускать сразу после обычного поиска</label></div>`;
+}
+window.OH_deepAuto = (ctx, exp) => {
+  const terms = exp.syn.slice(0, 3).join(", "), k = dkey(ctx, terms); deepCur = k;
+  const c = JSON.parse(localStorage.getItem(k) || "null");
+  const bind = () => {
+    const b = $("#deepGo"); if (b) b.onclick = () => startDeep(ctx, terms, k);
+    const a = $("#deepAuto"); if (a) a.onchange = () => localStorage.setItem("oh:deepAuto", a.checked ? "1" : "0");
+  };
+  if (c && c.dir && Date.now() - c.t < 7 * 864e5) { dpanel(deepHead("again") + '<span class="small"><span class="spin"></span>Загружаю сохранённые результаты…</span>'); bind(); loadDeep(c.dir, k, c.t); return; }
+  if (c && c.pending && Date.now() - c.t0 < 3600e3) { trackDeep(c.pending, k); return; }
+  if (!token()) { dpanel(deepHead() + `<span class="small">Чтобы глубокий поиск работал, один раз <button type="button" class="linkish ghConnect2">подключите GitHub</button>.</span>`); bind();
+    document.querySelector(".ghConnect2").onclick = () => $("#ghBtn").click(); return; }
+  dpanel(deepHead()); bind();
+  if (localStorage.getItem("oh:deepAuto") !== "0") startDeep(ctx, terms, k);
+};
+async function startDeep(ctx, terms, k) {
+  if (!token()) { $("#ghBtn").click(); return; }
+  const tag = "oh-" + Date.now().toString(36);
+  dpanel(deepHead() + '<div class="prog"><b><span class="spin"></span>Запускаю глубокий поиск…</b></div>');
+  try {
+    const r = await gh(`/repos/${OWNER}/${REPO}/actions/workflows/${DWF}/dispatches`, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main", inputs: { city: ctx.cityName, terms, lat: String(ctx.lat), lon: String(ctx.lon), limit: "40", sources: "google,2gis,yandex", client_tag: tag }, return_run_details: true }) });
+    let runId = null; if (r.status === 200) { try { runId = (await r.json()).workflow_run_id; } catch (e) {} }
+    const pending = { tag, runId, t0: Date.now(), terms };
+    localStorage.setItem(k, JSON.stringify({ pending, t0: pending.t0 }));
+    trackDeep(pending, k);
+  } catch (e) { dpanel(deepHead() + `<div class="prog bad">Не удалось запустить: ${esc(e.message)}</div>`); $("#deepGo").onclick = () => startDeep(ctx, terms, k); }
+}
+async function trackDeep(job, k) {
+  for (let tries = 0; ; tries++) {
+    if (deepCur !== k) return; // пользователь начал другой поиск
+    let run = null, steps = "";
+    try {
+      if (!job.runId) {
+        const list = await (await gh(`/repos/${OWNER}/${REPO}/actions/workflows/${DWF}/runs?event=workflow_dispatch&per_page=20`)).json();
+        const f = (list.workflow_runs || []).find(x => (x.display_title || "").includes(job.tag)); if (f) job.runId = f.id;
+      }
+      if (job.runId) {
+        run = await (await gh(`/repos/${OWNER}/${REPO}/actions/runs/${job.runId}`)).json();
+        const jobs = await (await gh(`/repos/${OWNER}/${REPO}/actions/runs/${job.runId}/jobs`)).json();
+        const st = ((jobs.jobs || [])[0] || {}).steps || [];
+        const cur = st.find(x => x.status === "in_progress");
+        steps = cur ? cur.name.replace(/^Run /, "") : "";
+      }
+    } catch (e) { console.warn(e); }
+    const el = (Date.now() - job.t0) / 1000;
+    if (run && run.status === "completed") {
+      if (run.conclusion !== "success") { dpanel(deepHead("again") + `<div class="prog bad">Глубокий поиск завершился с ошибкой. <a href="${esc(run.html_url)}" target="_blank" rel="noopener">Подробности</a></div>`); localStorage.removeItem(k); return; }
+      const dir = "run_" + run.id; localStorage.setItem(k, JSON.stringify({ dir, t: Date.now() }));
+      return loadDeep(dir, k, Date.now());
+    }
+    const label = { "Google Карты (gosom/google-maps-scraper)": "Google Карты", "2ГИС + Яндекс Карты, сборка результата": "2ГИС и Яндекс Карты", "Set up job": "подготовка", "Initialize containers": "подготовка" }[steps] || steps || (run ? (run.status === "queued" ? "в очереди" : "идёт") : "запускается");
+    dpanel(deepHead() + `<div class="prog"><b>🌐 Глубокий поиск «${esc(job.terms)}»</b><div class="bar"><i style="width:${Math.min(96, el / DEEP_EST * 100)}%"></i></div>
+      <span class="small">Сейчас: <b>${esc(label)}</b> · прошло ${fmt(el)} · обычно ≈ ${fmt(DEEP_EST)}. Результаты OpenStreetMap уже ниже — новые добавятся автоматически.</span></div>`);
+    $("#deepGo").disabled = true;
+    if (!job.runId && tries > 18) { dpanel(deepHead() + '<div class="prog bad">Запуск не найден в GitHub.</div>'); localStorage.removeItem(k); return; }
+    await new Promise(r => setTimeout(r, 10000));
+  }
+}
+async function loadDeep(dir, k, t) {
+  let d;
+  for (let i = 0; i < 6; i++) { try { d = await rawJson(`deep/results/${dir}/results.json`); break; } catch (e) { if (i === 5) { dpanel(deepHead("again") + `<div class="prog bad">Результаты не найдены: ${esc(e.message)}</div>`); return; } await new Promise(r => setTimeout(r, 5000)); } }
+  if (deepCur !== k) return;
+  const added = window.OH_merge(d.items || [], "deep");
+  const m = d.meta || {}, c = m.counts || {};
+  const errs = (m.errors || []).length ? `<br><span class="bad small">Не всё получилось: ${(m.errors || []).map(esc).join("; ")}</span>` : "";
+  dpanel(deepHead("again") + `<div class="prog ok"><span>✅ Глубокий поиск${t ? " от " + new Date(t).toLocaleString("ru-RU", { dateStyle: "short", timeStyle: "short" }) : ""}: Google Карты — ${c.google || 0}, 2ГИС — ${c["2gis"] || 0}, Яндекс — ${c.yandex || 0}. Новых в списке: <b>+${added}</b> (дубли объединены).</span>${errs}</div>`);
+  const ctx = window.OH.STATE.ctx;
+  $("#deepGo").onclick = () => startDeep(ctx, m.terms ? m.terms.join(", ") : ctx.exp.syn.slice(0, 3).join(", "), k);
+  const a = $("#deepAuto"); if (a) a.onchange = () => localStorage.setItem("oh:deepAuto", a.checked ? "1" : "0");
+}
+
 /* незавершённая разведка после перезагрузки страницы */
 try { const p = JSON.parse(localStorage.getItem(PENDING) || "null"); if (p && Date.now() - p.t0 < 3 * 3600e3) track(p); } catch (e) {}
 })();

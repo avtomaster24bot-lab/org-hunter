@@ -50,6 +50,7 @@ Object.assign(TAG_LABEL, {
 const KEY_LABEL = { shop:"Магазин", amenity:"Учреждение", office:"Офис", craft:"Мастерская", healthcare:"Медицина", leisure:"Досуг", tourism:"Туризм" };
 
 function categoryOf(t) {
+  if (t["oh:category"]) return t["oh:category"];
   for (const k of ["shop","amenity","office","craft","healthcare","leisure","tourism","industrial"]) {
     if (t[k] && TAG_LABEL[k + "=" + t[k]]) return TAG_LABEL[k + "=" + t[k]];
   }
@@ -100,10 +101,68 @@ async function geocodeCity(city) {
 
 /* ---------- Overpass ---------- */
 function cleanKw(s) { return s.trim().replace(/["\\]/g, "").replace(/[.*+?^${}()|[\]]/g, "."); }
+/* ---------- расширение запроса: синонимы, основы слов, транслит ---------- */
+const NAME_KEYS = "^(name|name:ru|name:kk|name:en|official_name|alt_name|short_name|brand|operator|description|description:ru)$";
+const BIZ_KEYS = "^(shop|office|craft|amenity|industrial|company|healthcare|leisure|tourism|service|landuse)$";
+const CONTACT_KEYS = "^(contact:)?(phone|mobile|website|email|instagram|whatsapp|telegram)$";
+const STOP = new Set("и в во на для по с со к из от у о об а или услуги услуга компания компании фирма фирмы тоо ооо ип г город частный частные недорого дешево дёшево круглосуточно срочно 24 24/7 лучший лучшие".split(" "));
+const ENDINGS = "ями ами ого его ому ему ыми ими ией иях ах ях ов ев ей ой ий ый ая яя ое ее ые ие ую юю ам ям ом ем ки ка ку ке а я ы и у ю е о ь".split(" ");
+const TRL = { а:"a",б:"b",в:"v",г:"g",д:"d",е:"e",ё:"e",ж:"zh",з:"z",и:"i",й:"y",к:"k",л:"l",м:"m",н:"n",о:"o",п:"p",р:"r",с:"s",т:"t",у:"u",ф:"f",х:"h",ц:"ts",ч:"ch",ш:"sh",щ:"sch",ъ:"",ы:"y",ь:"",э:"e",ю:"yu",я:"ya" };
+const translit = w => [...w].map(c => TRL[c] ?? c).join("");
+function stem(w) {
+  w = w.toLowerCase().replace(/ё/g, "е");
+  if (/^[a-z]+$/.test(w)) return w.length > 5 ? w.replace(/(ing|ers|er|es|s)$/, "") : w;
+  for (const e of ENDINGS) if (w.length - e.length >= 4 && w.endsWith(e)) return w.slice(0, -e.length);
+  return w;
+}
+function lev(a, b) { if (Math.abs(a.length - b.length) > 2) return 9; const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length]; }
+const words = s => s.toLowerCase().replace(/ё/g, "е").split(/[\s,.;:\/()«»"'+-]+/).filter(w => w && !STOP.has(w));
+function catScore(it, kw) {
+  const k = kw.toLowerCase().replace(/ё/g, "е").trim(); let sc = 0;
+  const trig = [...it.k, it.n.toLowerCase()];
+  if (it.k.includes(k)) return 100;
+  for (const t of trig) if (k.length >= 4 && (t.includes(k) || k.includes(t))) sc = Math.max(sc, 80);
+  const kws = words(k).map(stem).filter(x => x.length >= 3);
+  for (const w of kws) {
+    for (const t of trig) for (const tw of words(t)) {
+      const ts = stem(tw);
+      if (w.length >= 4 && (tw.startsWith(w) || ts === w || (ts.length >= 4 && w.startsWith(ts)))) sc = Math.max(sc, 60);
+      else if (w.length >= 5 && lev(w, ts) <= (w.length >= 7 ? 2 : 1)) sc = Math.max(sc, 45);
+    }
+    for (const st of it.s || []) { const x = st.replace(/\$$/, ""); if (x.length >= 4 && w.length >= 4 && (x.startsWith(w) || w.startsWith(x))) sc = Math.max(sc, 55); }
+  }
+  return sc;
+}
+function expandQuery(keyword, cat) {
+  const all = window.CATEGORIES.flatMap(g => g.items).filter(it => it.id !== "any_shop" && it.id !== "company");
+  let used = [], sugg = [], stems = [];
+  if (cat) used = [cat];
+  if (keyword) {
+    const ws = words(keyword);
+    stems = ws.map(w => w.length <= 3 ? w + "$" : stem(w));
+    if (!cat) {
+      const scored = all.map(it => [it, catScore(it, keyword)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
+      used = scored.filter(x => x[1] >= 50).slice(0, 4).map(x => x[0]);
+      sugg = scored.filter(x => x[1] < 50).slice(0, 4).map(x => x[0]);
+    }
+  }
+  if (!keyword || !cat) for (const c of used) stems.push(...(c.s || []));
+  for (const c of used) for (const r of c.rel || []) { const it = CAT_BY_ID[r]; if (it && !used.includes(it) && !sugg.includes(it)) sugg.push(it); }
+  const tr = stems.filter(x => /[а-я]/.test(x) && x.length >= 5 && !x.includes(" ")).map(x => translit(x.replace(/\$$/, "")));
+  stems = [...new Set([...stems, ...tr].map(x => x.toLowerCase().replace(/ё/g, "е")).filter(x => x.replace(/\$$/, "").length >= 2))].slice(0, 45);
+  const syn = [...new Set([keyword, ...used.flatMap(c => c.k.slice(0, 4))].filter(Boolean))].slice(0, 8);
+  return { used, sugg: sugg.slice(0, 6), stems, syn };
+}
+function stemRx(stems) {
+  const parts = stems.map(s => { const end = s.endsWith("$"); let e = cleanKw(s.replace(/\$$/, "")).replace(/е/g, "[её]"); return end ? e + "([^а-яёa-z0-9]|$)" : e; });
+  return `(^|[^а-яёa-z0-9])(${parts.join("|")})`;
+}
 function buildQuery(o) {
-  let decl = "", scope;
+  let scope;
   if (o.radius > 0) scope = `(around:${o.radius},${o.lat},${o.lon})`;
-  else if (o.areaId) { decl = `area(id:${o.areaId})->.a;\n`; scope = "(area.a)"; }
   else scope = `(${o.bbox.join(",")})`;
   const named = o.named ? '["name"]' : "";
   // Фильтры «с сайтом / телефоном / соцсетями» — прямо в запросе (декартово произведение вариантов ключей).
@@ -112,17 +171,20 @@ function buildQuery(o) {
   if (o.fSite) mul(['["website"]', '["contact:website"]']);
   if (o.fPhone) mul(['["phone"]', '["contact:phone"]', '["contact:mobile"]']);
   if (o.fSocial) mul(['[~"^(contact:)?(instagram|facebook|vk|telegram|whatsapp|youtube|tiktok|ok)$"~"."]']);
-  const lines = [];
-  const push0 = lines.push.bind(lines);
-  lines.push = (l) => { for (const r of req) push0(l.replace(/^nwr/, "nwr" + r)); };
-  const kwF = o.keyword ? `[~"^(name|name:ru|name:kk|name:en|official_name|alt_name|brand|operator|description|description:ru)$"~"${cleanKw(o.keyword)}",i]` : "";
-  if (o.cat) {
-    for (const f of o.cat.f) lines.push(`nwr${f}${named}${kwF}${scope};`);
+  const lines = [], add = l => { for (const r of req) lines.push(l.replace(/^nwr/, "nwr" + r)); };
+  const x = o.exp;
+  if (o.cat && o.keyword) {           // направление + слово = пересечение
+    const kwF = `[~"${NAME_KEYS}"~"${stemRx(words(o.keyword).map(w => w.length <= 3 ? w + "$" : stem(w)))}",i]`;
+    for (const f of o.cat.f) add(`nwr${f}${kwF}${scope};`);
   } else {
-    if (kwF) lines.push(`nwr${kwF}${scope};`);
-    for (const c of o.extraCats) for (const f of c.f) lines.push(`nwr${f}${named}${scope};`);
+    for (const c of x.used) for (const f of c.f) add(`nwr${f}${named}${scope};`);
+    if (x.stems.length) {
+      const rx = `[~"${NAME_KEYS}"~"${stemRx(x.stems)}",i]`;
+      add(`nwr${rx}[~"${BIZ_KEYS}"~"."]${scope};`);
+      add(`nwr${rx}[~"${CONTACT_KEYS}"~"."]${scope};`);
+    }
   }
-  return `[out:json][timeout:90];\n${decl}(\n${lines.join("\n")}\n);\nout center tags ${o.cap};`;
+  return `[out:json][timeout:90];\n(\n${lines.join("\n")}\n);\nout center tags ${o.cap};`;
 }
 // «Хеджированный» запрос: начинаем с первого сервера, если он молчит 9 с — параллельно подключаем следующий.
 async function overpass(q, onTry) {
@@ -199,8 +261,10 @@ function parse(el, ctx) {
   if (t.check_date) extra.push(["✔️", "Проверено в OSM: " + t.check_date]);
   const o = { id: el.type + "/" + el.id, type: el.type, osmId: el.id, lat, lon, name, alt, category: categoryOf(t), address, addrExtra,
     phones, emails, websites, socials, hours: hoursRu(t.opening_hours || t["contact:opening_hours"]), desc, extra, tags: t };
+  o.src = [el.src || "osm"]; o.ext = el.url ? { [el.src]: el.url } : {}; o.rating = el.rating ?? null; o.reviews = el.reviews ?? null;
+  o.osm = !el.src || el.src === "osm" || el.src === "nominatim" || el.src === "photon";
   o.dist = (lat != null && ctx.lat != null) ? distKm(ctx.lat, ctx.lon, lat, lon) : null;
-  o.score = (websites.length ? 3 : 0) + (phones.length ? 3 : 0) + (socials.length ? 2 : 0) + (emails.length ? 1 : 0) + (address ? 1 : 0) + (o.hours ? 1 : 0) + (desc ? 1 : 0) + (t.name ? 1 : 0);
+  o.score = (o.rating ? 1 : 0) + (websites.length ? 3 : 0) + (phones.length ? 3 : 0) + (socials.length ? 2 : 0) + (emails.length ? 1 : 0) + (address ? 1 : 0) + (o.hours ? 1 : 0) + (desc ? 1 : 0) + (t.name ? 1 : 0);
   return o;
 }
 
@@ -233,6 +297,7 @@ function deepLinks(ctx) {
   $("#deep").classList.remove("hidden");
 }
 
+const SRC_LABEL = { osm: "OSM", nominatim: "OSM·поиск", photon: "Photon", "2gis": "2ГИС", "2gisapi": "2ГИС", yandex: "Яндекс", google: "Google Карты" };
 function cardHtml(o, i) {
   const ctx = STATE.ctx, cc = ctx.cc;
   const nm = o.tags.name ? o.name : "";
@@ -247,20 +312,22 @@ function cardHtml(o, i) {
   if (o.hours) rows.push(["🕒", esc(o.hours)]);
   for (const [ic, tx] of o.extra) rows.push([ic, esc(tx)]);
   if (o.dist != null) rows.push(["📏", o.dist.toFixed(1) + " км от центра поиска"]);
-  const ll = `${o.lat},${o.lon}`;
+  const ll = o.lat != null ? `${o.lat},${o.lon}` : enc(o.name + " " + ctx.cityName);
   const links = [
     ["Найти в Google", `https://www.google.com/search?q=${enc(qName)}`],
     ["в 2GIS", `https://2gis.${tld(cc)}/search/${enc(nm || o.category)}?m=${o.lon},${o.lat}/17`],
     ["в Instagram", `https://www.google.com/search?q=${enc("site:instagram.com " + qName)}`],
     ["Google Карты", `https://www.google.com/maps/search/?api=1&query=${ll}`],
     ["Яндекс Карты", `https://yandex.${yTld(cc)}/maps/?pt=${o.lon},${o.lat}&z=17&l=map`],
-    ["OSM", `https://www.openstreetmap.org/${o.type}/${o.osmId}`]
+    ...(o.osm ? [["OSM", `https://www.openstreetmap.org/${o.type}/${o.osmId}`]] : [])
   ];
+  for (const [k, u] of Object.entries(o.ext || {})) if (u) links.unshift([SRC_LABEL[k] ? "Открыть в " + SRC_LABEL[k] : k, u]);
   const tagRows = Object.entries(o.tags).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("");
   const isSel = STATE.selected.has(o.id);
   return `<article class="card${isSel ? " sel" : ""}" id="c${i}">
     <div class="cardtop"><span class="cat">${esc(o.category)}</span><label class="pick"><input type="checkbox" data-pick="${i}"${isSel ? " checked" : ""}> в лиды</label></div>
     <h3>${esc(o.name)}</h3>
+    <div class="srcs">${o.src.map(k => `<span class="sb ${k}">${SRC_LABEL[k] || k}</span>`).join("")}${o.rating ? `<span class="rt">★ ${esc(o.rating)}${o.reviews ? " · " + esc(o.reviews) + " отз." : ""}</span>` : ""}</div>
     ${o.alt.length ? `<div class="muted" style="margin:0;font-size:13px">${esc(o.alt.join(" · "))}</div>` : ""}
     <div class="badges">
       <span class="b ${o.websites.length ? "on" : ""}">сайт</span><span class="b ${o.phones.length ? "on" : ""}">телефон</span>
@@ -320,20 +387,101 @@ async function copyAll() {
 }
 
 /* ---------- поиск ---------- */
-function matchCats(kw) {
-  const k = kw.toLowerCase().trim(); if (k.length < 3) return [];
-  const out = [];
-  for (const g of window.CATEGORIES) for (const it of g.items) {
-    if (it.id === "any_shop" || it.id === "company") continue;
-    if (it.k.some(s => s === k || (k.length >= 4 && (s.startsWith(k) || k.startsWith(s))) || it.n.toLowerCase().includes(k))) out.push(it);
-  }
-  return out.slice(0, 4);
+/* ---------- дополнительные бесплатные источники (браузер) ---------- */
+const BAD_CLASS = /^(highway|place|boundary|natural|waterway|railway|route|landuse|building|public_transport|bridge|junction)$/;
+async function nominatimPOI(term, ctx) {
+  const [s_, w, n, e] = ctx.bbox;
+  const r = await nominatim(`/search?format=jsonv2&limit=40&extratags=1&namedetails=1&addressdetails=1&bounded=1&viewbox=${w},${n},${e},${s_}&q=${enc(term)}`);
+  return r.filter(x => !BAD_CLASS.test(x.category) || (x.category === "landuse" && /industrial|landfill/.test(x.type)) || (x.category === "building" && x.extratags && (x.extratags.phone || x.extratags.website)))
+    .map(x => { const a = x.address || {}, nd = x.namedetails || {};
+      return { type: x.osm_type, id: x.osm_id, lat: +x.lat, lon: +x.lon, src: "nominatim",
+        tags: { ...(x.extratags || {}), name: nd.name || x.name, "name:ru": nd["name:ru"], [x.category]: x.type, "addr:street": a.road, "addr:housenumber": a.house_number, "addr:city": a.city || a.town } }; });
 }
-async function search(ev) {
-  ev && ev.preventDefault();
+async function photonPOI(term, ctx) {
+  const [s_, w, n, e] = ctx.bbox;
+  const r = await fetch(`https://photon.komoot.io/api/?limit=40&q=${enc(term)}&bbox=${w},${s_},${e},${n}`).then(r => r.ok ? r.json() : { features: [] });
+  return (r.features || []).filter(f => f.properties && f.properties.name && !BAD_CLASS.test(f.properties.osm_key))
+    .map(f => { const p = f.properties; return { type: ({ N: "node", W: "way", R: "relation" })[p.osm_type] || "node", id: p.osm_id, lat: f.geometry.coordinates[1], lon: f.geometry.coordinates[0], src: "photon",
+      tags: { name: p.name, [p.osm_key]: p.osm_value, "addr:street": p.street, "addr:housenumber": p.housenumber, "addr:city": p.city } }; });
+}
+const DGIS_SOC = { instagram: "instagram", vkontakte: "vk", telegram: "telegram", whatsapp: "whatsapp", youtube: "youtube", facebook: "facebook", tiktok: "tiktok", odnoklassniki: "ok" };
+async function dgisAPI(term, ctx, key) {
+  const out = [], base = `https://catalog.api.2gis.com/3.0/items?key=${enc(key)}&type=branch&page_size=10&location=${ctx.lon},${ctx.lat}&q=${enc(term + " " + ctx.cityName)}`;
+  const fields = "&fields=items.point,items.contact_groups,items.rubrics,items.reviews,items.schedule";
+  for (let page = 1; page <= 3; page++) {
+    let j = await fetch(base + fields + "&page=" + page).then(r => r.json());
+    if (j.meta && j.meta.code !== 200 && page === 1) j = await fetch(base + "&fields=items.point,items.rubrics&page=1").then(r => r.json());
+    if (!j.meta || j.meta.code !== 200) { if (page === 1) throw new Error("2ГИС API: " + ((j.meta && j.meta.error && j.meta.error.message) || "ошибка ключа")); break; }
+    for (const b of (j.result && j.result.items) || []) {
+      const t = { name: b.name, "addr:full": b.address_name || "", "oh:category": (b.rubrics || []).map(r => r.name).slice(0, 2).join(", ") || "Организация" };
+      const ph = [], web = [], em = [];
+      for (const g of b.contact_groups || []) for (const c of g.contacts || []) {
+        if (c.type === "phone") ph.push(c.text || c.value); else if (c.type === "email") em.push(c.value);
+        else if (c.type === "website" && (c.text || "").includes(".")) web.push((c.text.startsWith("http") ? "" : "https://") + c.text);
+        else if (DGIS_SOC[c.type]) t["contact:" + DGIS_SOC[c.type]] = c.url || c.value;
+      }
+      if (ph.length) t.phone = ph.join("; "); if (web.length) t.website = web.join("; "); if (em.length) t.email = em.join("; ");
+      out.push({ type: "2gisapi", id: String(b.id).split("_")[0], lat: b.point && b.point.lat, lon: b.point && b.point.lon, src: "2gisapi",
+        url: `https://2gis.${tld(ctx.cc)}/firm/${String(b.id).split("_")[0]}`, rating: b.reviews && b.reviews.general_rating, reviews: b.reviews && b.reviews.general_review_count, tags: t });
+    }
+    if (((j.result && j.result.items) || []).length < 10) break;
+  }
+  return out;
+}
+// элементы «глубокого поиска» (GitHub Actions) → формат элементов OSM
+function extToEl(it) {
+  const t = { name: it.name, "addr:full": it.address || "", "oh:category": it.category || "Организация", description: it.description || "", opening_hours: it.hours || "" };
+  if (it.phones && it.phones.length) t.phone = it.phones.join("; ");
+  if (it.websites && it.websites.length) t.website = it.websites.join("; ");
+  if (it.emails && it.emails.length) t.email = it.emails.join("; ");
+  for (const [k, v] of Object.entries(it.socials || {})) if (v && v.length) t["contact:" + k] = v.join("; ");
+  return { type: it.source, id: it.id, lat: it.lat, lon: it.lon, src: it.source, url: it.url, rating: it.rating, reviews: it.reviews, tags: t };
+}
+
+/* ---------- объединение и дубли ---------- */
+const NOISE = new Set("компания компании тоо ооо ип по вывозу вывоз мусора услуги сервис центр офис филиал головной транспортная клининговая llp ltd".split(" "));
+const nameKey = n => (n || "").toLowerCase().replace(/ё/g, "е").replace(/[«»"'.,()\-–—]/g, " ").split(/\s+/).filter(w => w.length > 1 && !NOISE.has(w));
+const digits = p => (p || "").replace(/\D/g, "").slice(-10);
+function similar(a, b) {
+  const A = nameKey(a.name), B = nameKey(b.name); if (!A.length || !B.length) return false;
+  const inter = A.filter(w => B.some(x => x === w || (w.length >= 5 && (x.startsWith(w) || w.startsWith(x))))).length;
+  return inter / Math.min(A.length, B.length) >= 0.6;
+}
+function sameOrg(a, b) {
+  if (a.id === b.id) return true;
+  if (a.osm && b.osm && a.type === b.type && String(a.osmId) === String(b.osmId)) return true;
+  const ph = a.phones.map(digits).filter(x => x.length >= 9), shared = ph.length && b.phones.some(p => ph.includes(digits(p)));
+  const near = a.lat != null && b.lat != null && distKm(a.lat, a.lon, b.lat, b.lon) < 0.25;
+  return (shared && (similar(a, b) || near)) || (near && similar(a, b));
+}
+function mergeOrg(m, o) {
+  for (const k of ["phones", "websites", "emails"]) for (const v of o[k]) if (!m[k].some(x => (k === "phones" ? digits(x) === digits(v) : x.replace(/\/$/, "").toLowerCase() === v.replace(/\/$/, "").toLowerCase()))) m[k].push(v);
+  for (const sc of o.socials) if (!m.socials.some(x => x.url.replace(/\/$/, "").toLowerCase() === sc.url.replace(/\/$/, "").toLowerCase())) m.socials.push(sc);
+  for (const k of o.src) if (!m.src.includes(k)) m.src.push(k);
+  Object.assign(m.ext, o.ext);
+  if (!m.address && o.address) m.address = o.address; if (!m.hours && o.hours) m.hours = o.hours; if (!m.desc && o.desc) m.desc = o.desc;
+  if (o.rating && (!m.rating || (o.reviews || 0) > (m.reviews || 0))) { m.rating = o.rating; m.reviews = o.reviews; }
+  if (m.name === "Без названия" && o.name) m.name = o.name;
+  if (m.category === "Организация" && o.category) m.category = o.category;
+  if (m.lat == null && o.lat != null) { m.lat = o.lat; m.lon = o.lon; m.dist = o.dist; }
+  m.score = (m.rating ? 1 : 0) + (m.websites.length ? 3 : 0) + (m.phones.length ? 3 : 0) + (m.socials.length ? 2 : 0) + (m.emails.length ? 1 : 0) + (m.address ? 1 : 0) + (m.hours ? 1 : 0) + (m.desc ? 1 : 0) + 1 + m.src.length;
+}
+function addOrgs(list, items) { let added = 0;
+  for (const o of items) { const m = list.find(x => sameOrg(x, o)); if (m) mergeOrg(m, o); else { list.push(o); added++; } }
+  return added; }
+window.OH_merge = (items, label) => { // вызывается «глубоким поиском»
+  const parsed = items.map(extToEl).filter(e => e.tags.name).map(e => parse(e, STATE.ctx));
+  const before = STATE.all.length; addOrgs(STATE.all, parsed); applyView(); renderFallback();
+  return STATE.all.length - before;
+};
+
+/* ---------- поиск ---------- */
+async function search(ev, override) {
+  ev && ev.preventDefault && ev.preventDefault();
+  if (!override) STATE.override = null;
   const city = $("#city").value.trim(), catId = $("#category").value, keyword = $("#keyword").value.trim();
   if (!city) return setStatus("Укажите город", true);
-  if (!catId && !keyword) return setStatus("Выберите направление или введите ключевое слово", true);
+  if (!catId && !keyword && !STATE.override) return setStatus("Выберите направление или введите ключевое слово", true);
   const district = $("#district").value.trim();
   let radius = +$("#radius").value;
   const p = new URLSearchParams({ city, cat: catId, q: keyword, d: district, r: radius, lim: $("#limit").value, s: +$("#fSite").checked, p: +$("#fPhone").checked, so: +$("#fSocial").checked, n: +$("#fNamed").checked });
@@ -355,34 +503,88 @@ async function search(ev) {
       else setStatus("Район не найден, ищу по всему городу…");
     }
     const cat = catId ? CAT_BY_ID[catId] : null;
-    const extraCats = !cat && keyword ? matchCats(keyword) : [];
-    ctx.what = cat ? (keyword ? cat.n.split(" /")[0] + " " + keyword : cat.n.split(" /")[0]) : keyword;
-    STATE.ctx = ctx;
-    deepLinks(ctx);
+    let exp = expandQuery(keyword, cat);
+    if (STATE.override) exp = { ...exp, ...STATE.override, syn: [...new Set([keyword, ...STATE.override.used.flatMap(c => c.k.slice(0, 3)), ...STATE.override.stems.filter(x => x.length >= 4 && !x.endsWith("$")).slice(0, 3)].filter(Boolean))].slice(0, 8) };
+    ctx.what = cat ? (keyword ? cat.n.split(" /")[0] + " " + keyword : cat.n.split(" /")[0]) : (keyword || (exp.used[0] && exp.used[0].n.split(" /")[0]) || exp.stems[0] || "");
+    ctx.exp = exp; ctx.radius = radius;
+    STATE.ctx = ctx; STATE.exp = exp;
     const cap = Math.max(+$("#limit").value * 2, 400);
-    const q = buildQuery({ ...ctx, radius, cat, keyword, extraCats, named: $("#fNamed").checked, cap,
+    const q = buildQuery({ ...ctx, radius, cat, keyword: STATE.override ? "" : keyword, exp, named: $("#fNamed").checked, cap,
       fSite: $("#fSite").checked, fPhone: $("#fPhone").checked, fSocial: $("#fSocial").checked });
     console.log(q);
     const t0 = Date.now();
-    const data = await overpass(q, i => setStatus(`<span class="spin"></span>Сканирую OpenStreetMap: ${cat ? cat.n : "«" + keyword + "»"} в ${esc(cityName)}…` + (i < 0 ? " (серверы перегружены, пробую ещё раз…)" : i ? ` (подключаю резервный сервер №${i + 1})` : "")));
+    const terms = exp.syn.slice(0, 3);
+    const counts = {};
+    // параллельно: Overpass, Photon, (2ГИС API по ключу); Nominatim — по очереди (1 запрос/с)
+    const key2 = (localStorage.getItem("oh:2gisKey") || "").trim();
+    const side = [
+      Promise.all(terms.map(t => photonPOI(t, ctx).catch(() => []))).then(r => ({ src: "photon", items: r.flat() })),
+      (async () => { const r = []; for (const t of terms.slice(0, 2)) { try { r.push(...await nominatimPOI(t, ctx)); } catch (e) {} } return { src: "nominatim", items: r }; })(),
+      key2 ? (async () => { const r = []; let err = ""; for (const t of terms.slice(0, 2)) { try { r.push(...await dgisAPI(t, ctx, key2)); } catch (e) { err = e.message; break; } } return { src: "2gisapi", items: r, err }; })() : Promise.resolve(null)
+    ];
+    const data = await overpass(q, i => setStatus(`<span class="spin"></span>Ищу «${esc(ctx.what)}» в ${esc(cityName)}: OpenStreetMap${key2 ? ", 2ГИС" : ""}, Photon, Nominatim…` + (i < 0 ? " (серверы перегружены, пробую ещё раз…)" : i ? ` (подключаю резервный сервер №${i + 1})` : "")));
     const seen = new Set(); STATE.selected.clear();
     STATE.capHit = (data.elements || []).length >= cap;
-    STATE.all = (data.elements || []).filter(e => e.tags && !seen.has(e.type + e.id) && seen.add(e.type + e.id)).map(e => parse(e, ctx));
+    STATE.all = [];
+    counts.osm = addOrgs(STATE.all, (data.elements || []).filter(e => e.tags && !seen.has(e.type + e.id) && seen.add(e.type + e.id)).map(e => parse(e, ctx)));
     $("#resultsBox").classList.remove("hidden");
     initMap(); map.invalidateSize();
-    applyView();
-    const note = extraCats.length ? ` Также учтены категории: ${extraCats.map(c => c.n).join(", ")}.` : "";
+    applyView(); renderTerms(); renderFallback();
     const place = [g.name, g.address && g.address.country].filter(Boolean).join(", ") || g.display_name;
-    setStatus(`Готово: ${STATE.all.length}${STATE.capHit ? "+" : ""} ${plural(STATE.all.length, "организация", "организации", "организаций")} в «${esc(place)}» за ${((Date.now() - t0) / 1000).toFixed(1)} с.${esc(note)}` + (STATE.all.length ? "" : " Ничего не нашлось — попробуйте другое слово или «Глубокий поиск»."));
-    if (window.innerWidth < 860) $("#deep").scrollIntoView({ behavior: "smooth" });
+    const fin = (extra) => setStatus(`Готово: ${STATE.all.length}${STATE.capHit ? "+" : ""} ${plural(STATE.all.length, "организация", "организации", "организаций")} в «${esc(place)}» за ${((Date.now() - t0) / 1000).toFixed(1)} с · ` +
+      Object.entries(counts).map(([k, v]) => `${SRC_LABEL[k] || k}: ${k === "osm" ? v : "+" + v}`).join(" · ") + (extra || ""));
+    fin(" · дополняю из других источников…");
+    const side2 = await Promise.all(side);
+    let err2 = "";
+    for (const r of side2) if (r) { const its = r.items.filter(e => e.tags && e.tags.name).map(e => parse(e, ctx)); counts[r.src] = addOrgs(STATE.all, its); if (r.err) err2 = " · ⚠️ " + r.err; }
+    applyView(); renderFallback(); fin(err2);
+    if (window.OH_deepAuto) window.OH_deepAuto(ctx, exp);
   } catch (e) {
     console.error(e); setStatus("⚠️ " + esc(e.message || e), true);
   } finally { go.disabled = false; }
 }
 
+/* ---------- «Искали по» и похожие направления ---------- */
+function renderTerms() {
+  const x = STATE.exp, box = $("#terms"); if (!x) return;
+  box.innerHTML = `<div class="tl"><b>Искали по:</b> ${x.used.map(c => `<span class="tchip cat">${esc(c.n)}<button type="button" data-rmcat="${c.id}" title="убрать">×</button></span>`).join("")}
+    ${x.stems.slice(0, 30).map((st, i) => `<span class="tchip">${esc(st.replace(/\$$/, ""))}<button type="button" data-rmst="${i}" title="убрать">×</button></span>`).join("")}${x.stems.length > 30 ? `<span class="muted small">+${x.stems.length - 30}</span>` : ""}
+    <input id="addTerm" placeholder="+ слово" size="10"><button type="button" class="btn small" id="addTermBtn">Добавить</button></div>
+    ${x.sugg.length ? `<div class="tl"><b>Похожие направления:</b> ${x.sugg.map(c => `<button type="button" class="tchip add" data-addcat="${c.id}">+ ${esc(c.n)}</button>`).join("")}</div>` : ""}`;
+}
+function rerun(mut) {
+  const x = STATE.exp; const o = { used: [...x.used], stems: [...x.stems], sugg: [...x.sugg] }; mut(o);
+  STATE.override = o; search(null, true);
+}
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.dataset.rmcat) rerun(o => { const c = CAT_BY_ID[t.dataset.rmcat]; o.used = o.used.filter(x => x !== c); o.stems = o.stems.filter(s => !(c.s || []).includes(s)); });
+  else if (t.dataset.rmst) rerun(o => o.stems.splice(+t.dataset.rmst, 1));
+  else if (t.dataset.addcat) rerun(o => { const c = CAT_BY_ID[t.dataset.addcat]; o.used.push(c); o.stems.push(...(c.s || [])); o.sugg = o.sugg.filter(x => x !== c); });
+  else if (t.id === "addTermBtn") { const v = $("#addTerm").value.trim(); if (v) rerun(o => o.stems.push(...words(v).map(w => w.length <= 3 ? w + "$" : stem(w)))); }
+});
+document.addEventListener("keydown", e => { if (e.target.id === "addTerm" && e.key === "Enter") { e.preventDefault(); $("#addTermBtn").click(); } });
+
+/* ---------- запасные ссылки на справочники ---------- */
+function renderFallback() {
+  const ctx = STATE.ctx, x = STATE.exp, box = $("#fallback"); if (!ctx || !x) return;
+  const n = STATE.all.length, few = n < 5, cc = ctx.cc;
+  const row = q => `<div class="fbrow"><span>«${esc(q)}»</span>
+    <a class="chip" target="_blank" rel="noopener" href="https://2gis.${tld(cc)}/search/${enc(q)}?m=${ctx.lon},${ctx.lat}/12">2ГИС</a>
+    <a class="chip" target="_blank" rel="noopener" href="https://yandex.${yTld(cc)}/maps/?text=${enc(q + " " + ctx.cityName)}&ll=${ctx.lon},${ctx.lat}&z=12">Яндекс Карты</a>
+    <a class="chip" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${enc(q + " " + ctx.cityName)}/@${ctx.lat},${ctx.lon},12z">Google Карты</a></div>`;
+  box.className = few ? "panel fb big" : "fb small";
+  box.innerHTML = few
+    ? `<h2>${n ? "Нашлось мало" : "В открытых данных ничего не нашлось"} — так бывает</h2>
+       <p class="small">OpenStreetMap и его поиск знают далеко не все компании, особенно в Казахстане. Нажмите <b>«🌐 Глубокий поиск»</b> ниже — сайт сам соберёт организации из Google Карт, 2ГИС и Яндекс Карт и добавит их в этот список. Или откройте справочник сразу:</p>
+       ${x.syn.slice(0, 6).map(row).join("")}`
+    : `<details><summary>Открыть этот запрос в 2ГИС / Яндекс / Google Картах</summary>${x.syn.slice(0, 6).map(row).join("")}</details>`;
+}
+
 /* ---------- готовое сообщение (шаблон, отправляете вы сами) ---------- */
 const ME_KEYS = ["myName", "myOffer", "myContact"];
 for (const k of ME_KEYS) { const el = $("#" + k); el.value = localStorage.getItem("oh:" + k) || ""; el.addEventListener("input", () => localStorage.setItem("oh:" + k, el.value.trim())); }
+{ const el = $("#key2gis"); el.value = localStorage.getItem("oh:2gisKey") || ""; el.addEventListener("input", () => el.value.trim() ? localStorage.setItem("oh:2gisKey", el.value.trim()) : localStorage.removeItem("oh:2gisKey")); }
 function me() { return { name: $("#myName").value.trim() || "[Ваше имя]", offer: $("#myOffer").value.trim() || "[чем вы занимаетесь]", contact: $("#myContact").value.trim() }; }
 function draftMessage(o) {
   const m = me(), nm = o.tags.name ? o.name : "", city = STATE.ctx.cityName;

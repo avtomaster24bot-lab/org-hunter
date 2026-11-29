@@ -70,6 +70,11 @@
         <label class="fld"><span>Чем вы занимаетесь <small>(для сообщений и КП)</small></span><input id="myOffer" placeholder="Например: делаю сайты и рекламу для автосервисов"></label>
         <label class="fld"><span>Ваш контакт <small>(необязательно)</small></span><input id="myContact" placeholder="+7 700 000 00 00 / @telegram"></label>
       </div>
+      <details class="more2"><summary>Ключ 2ГИС API (необязательно)</summary>
+        <p class="small muted">Если есть ключ 2ГИС (Places API), результаты 2ГИС будут добавляться сразу, без «Глубокого поиска». Бесплатный демо-ключ: зарегистрируйтесь на
+        <a href="https://platform.2gis.ru" target="_blank" rel="noopener">platform.2gis.ru</a> → «Создать демо-ключ» (действует 1 месяц, 1000 запросов, до 10 результатов на страницу). Ключ хранится только в этом браузере.</p>
+        <input id="key2gis" type="password" placeholder="ключ 2ГИС" autocomplete="off">
+      </details>
       <div class="checks">
         <label><input type="checkbox" id="fSite"> только с сайтом</label>
         <label><input type="checkbox" id="fPhone"> только с телефоном</label>
@@ -122,13 +127,12 @@
     </form>
   </dialog>
 
-  <section id="deep" class="panel hidden">
-    <h2>🔎 Глубокий поиск</h2>
-    <p class="muted">OpenStreetMap знает не все компании. Тот же запрос в других справочниках:</p>
-    <div id="deepLinks" class="chips"></div>
-  </section>
+
 
   <section id="resultsBox" class="hidden">
+    <div id="terms" class="panel terms"></div>
+    <div id="deepPanel" class="panel deepp"></div>
+    <div id="fallback"></div>
     <div id="stats" class="stats"></div>
     <div id="map" class="map"></div>
     <div class="toolbar panel">

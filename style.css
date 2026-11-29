@@ -102,3 +102,18 @@ dialog::backdrop{background:rgba(15,20,35,.55)}
 .kp summary,.src summary{cursor:pointer;font-weight:600;color:var(--acc2)}
 .src ul{margin:6px 0 0;padding-left:18px;font-size:13px;word-break:break-all}
 @media (max-width:860px){.rcards{grid-template-columns:1fr}}
+
+.terms{display:flex;flex-direction:column;gap:8px;padding:12px}
+.tl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.tl input{width:auto;min-height:32px;padding:5px 9px;font-size:13px}.tl .btn{min-height:32px;padding:5px 10px}
+.tchip{display:inline-flex;align-items:center;gap:3px;background:#eef2fa;border-radius:999px;padding:3px 4px 3px 10px;font-size:12.5px;border:0;font:inherit;font-size:12.5px}
+.tchip.cat{background:#fff1ea;color:#b33a0a;font-weight:600}
+.tchip button{border:0;background:none;cursor:pointer;font-size:15px;line-height:1;color:#7a8299;padding:0 5px}
+.tchip.add{cursor:pointer;padding:4px 10px;background:#e8f7ee;color:#137a3a;font-weight:600}
+.fb.big{border-color:#ffd2bf;background:#fff8f4}.fb.small{margin:6px 0 10px;font-size:13px}.fb summary{cursor:pointer;color:var(--acc2)}
+.fbrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:5px 0}.fbrow span{min-width:150px;font-size:13px;font-weight:600}
+.srcs{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.sb{font-size:10.5px;font-weight:700;border-radius:5px;padding:1px 6px;background:#e9edf5;color:#4a5470}
+.sb.google{background:#e8f0fe;color:#1a56c4}.sb.\32gis,.sb.\32gisapi{background:#e6f6ec;color:#15803d}.sb.yandex{background:#fff4d6;color:#a16207}
+.rt{font-size:12px;font-weight:700;color:#a16207}
+.deepp{display:flex;flex-direction:column;gap:8px}.deepp .row1{display:flex;gap:10px;align-items:center;flex-wrap:wrap}

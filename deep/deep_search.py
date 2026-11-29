@@ -37,7 +37,10 @@ def two_gis(mc, terms, slug, limit, errors, log):
         for page in range(1, 6):
             url = f"https://2gis.ru/{slug}/search/{urllib.parse.quote(term)}" + (f"/page/{page}" if page > 1 else "")
             html, err = fetch(mc, url)
-            if err: errors.append("2ГИС: " + err); break
+            if err:
+                if "HTTP 404" not in err: errors.append("2ГИС: " + err)   # 404 у 2ГИС = «ничего не найдено»
+                else: log(f"2ГИС «{term}»: ничего не найдено")
+                break
             got = 0
             for data in mc["two_gis_data"](html):
                 for b in mc["walk"](data, lambda d: d.get("type") == "branch" and "name" in d and "id" in d and "point" in d):
@@ -77,7 +80,7 @@ def two_gis(mc, terms, slug, limit, errors, log):
                 except Exception: pass
         res.append(item)
         if i % 10 == 9: log(f"2ГИС карточки: {i + 1}/{min(limit, len(out))}")
-        time.sleep(1.2)
+        time.sleep(0.8)
     return res
 
 def yandex(mc, terms, city, lat, lon, limit, errors, log):
